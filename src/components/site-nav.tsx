@@ -22,8 +22,9 @@ export function SiteNav({ dict, locale }: { dict: Dictionary; locale: Locale }) 
 
   const links = [
     { href: "#projets", label: dict.nav.projects, index: "01" },
-    { href: "#systeme", label: dict.nav.system, index: "02" },
-    { href: "#contact", label: dict.nav.contact, index: "03" },
+    { href: "#preuves", label: dict.nav.proof, index: "02" },
+    { href: "#systeme", label: dict.nav.system, index: "03" },
+    { href: "#contact", label: dict.nav.contact, index: "04" },
   ];
 
   return (
@@ -38,7 +39,7 @@ export function SiteNav({ dict, locale }: { dict: Dictionary; locale: Locale }) 
         className={cn(
           "transition-all duration-500",
           condensed
-            ? "border-b border-line/80 bg-ink/70 backdrop-blur-xl"
+            ? "border-b border-line/80 bg-white/75 shadow-[0_8px_30px_rgba(15,23,42,0.04)] backdrop-blur-xl"
             : "border-b border-transparent bg-transparent",
         )}
       >
@@ -51,7 +52,7 @@ export function SiteNav({ dict, locale }: { dict: Dictionary; locale: Locale }) 
             aria-label={`${dict.nav.brand} — ${dict.meta.role}`}
             className="group flex items-center gap-3"
           >
-            <span className="grid size-9 place-items-center rounded-xl border border-line bg-ink-card/70 transition-colors group-hover:border-violet/50">
+            <span className="grid size-9 place-items-center rounded-xl border border-line bg-white/80 shadow-sm transition-all duration-300 group-hover:-translate-y-0.5 group-hover:border-violet/40 group-hover:shadow-md">
               <BrandMark className="size-6 transition-transform duration-500 group-hover:scale-105" />
             </span>
             <span className="flex flex-col gap-1 leading-none">
@@ -81,7 +82,7 @@ export function SiteNav({ dict, locale }: { dict: Dictionary; locale: Locale }) 
           </ul>
 
           <div className="flex items-center gap-2.5">
-            <span className="hidden items-center gap-2 font-mono text-[0.65rem] tracking-[0.18em] text-mute uppercase lg:flex">
+            <span className="hidden items-center gap-2 font-mono text-[0.65rem] tracking-[0.18em] text-mute uppercase xl:flex">
               <span aria-hidden="true" className="size-1.5 rounded-full bg-lime animate-pulse-dot" />
               {dict.nav.available}
             </span>
@@ -92,7 +93,7 @@ export function SiteNav({ dict, locale }: { dict: Dictionary; locale: Locale }) 
               href="https://github.com/raysnothing-sketch"
               target="_blank"
               rel="noreferrer noopener"
-              className="flex items-center gap-2 rounded-full border border-line bg-ink-card/60 px-3.5 py-2 text-xs text-chalk transition-colors hover:border-violet/60 hover:bg-ink-card"
+              className="flex items-center gap-2 rounded-full border border-line bg-white/70 px-3.5 py-2 text-xs text-chalk shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-violet/40 hover:bg-white"
             >
               <GithubMark className="size-4" />
               <span className="hidden sm:inline">GitHub</span>

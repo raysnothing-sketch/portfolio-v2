@@ -1,24 +1,24 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #05060a;
-  --color-ink-soft: #0a0d16;
-  --color-ink-card: #0c101c;
-  --color-line: #1a2033;
-  --color-line-soft: #131829;
-  --color-mute: #8b93ab;
-  --color-chalk: #eef1f8;
-  --color-violet: #7c5cff;
-  --color-cyan: #22d3ee;
-  --color-lime: #b6f36b;
+  --color-ink: #f7f8fc;
+  --color-ink-soft: #eef1f8;
+  --color-ink-card: #ffffff;
+  --color-line: #dbe2f0;
+  --color-line-soft: #e8edf6;
+  --color-mute: #55607a;
+  --color-chalk: #12172a;
+  --color-violet: #6d5efc;
+  --color-cyan: #0891b2;
+  --color-lime: #65a30d;
 
   --font-sans: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 
-  --animate-marquee: marquee 38s linear infinite;
+  --animate-marquee: marquee 34s linear infinite;
   --animate-float-slow: float-slow 9s ease-in-out infinite;
   --animate-pulse-dot: pulse-dot 2.4s ease-in-out infinite;
-  --animate-scan: scan 7s linear infinite;
+  --animate-aurora: aurora 14s ease-in-out infinite alternate;
 }
 
 @keyframes marquee {
@@ -44,20 +44,20 @@
   0%,
   100% {
     opacity: 1;
-    box-shadow: 0 0 0 0 rgba(182, 243, 107, 0.45);
+    box-shadow: 0 0 0 0 rgba(101, 163, 13, 0.35);
   }
   50% {
-    opacity: 0.65;
-    box-shadow: 0 0 0 6px rgba(182, 243, 107, 0);
+    opacity: 0.7;
+    box-shadow: 0 0 0 8px rgba(101, 163, 13, 0);
   }
 }
 
-@keyframes scan {
+@keyframes aurora {
   0% {
-    transform: translateY(-100%);
+    transform: translate3d(-2%, -1%, 0) scale(1);
   }
   100% {
-    transform: translateY(100vh);
+    transform: translate3d(2%, 2%, 0) scale(1.04);
   }
 }
 
@@ -69,24 +69,28 @@
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    color-scheme: light;
   }
 
   body {
-    background-color: var(--color-ink);
+    background:
+      radial-gradient(1200px 600px at 10% -10%, rgba(109, 94, 252, 0.12), transparent 55%),
+      radial-gradient(900px 500px at 90% 0%, rgba(8, 145, 178, 0.1), transparent 50%),
+      linear-gradient(180deg, #fbfcff 0%, #f3f6fc 100%);
     color: var(--color-chalk);
     font-family: var(--font-sans);
     overflow-x: clip;
   }
 
   ::selection {
-    background-color: color-mix(in oklab, var(--color-violet) 45%, transparent);
-    color: #fff;
+    background-color: color-mix(in oklab, var(--color-violet) 28%, white);
+    color: #0f172a;
   }
 
   :focus-visible {
     outline: 2px solid var(--color-cyan);
     outline-offset: 3px;
-    border-radius: 2px;
+    border-radius: 4px;
   }
 
   ::-webkit-scrollbar {
@@ -95,17 +99,17 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #06070c;
+    background: #edf2fa;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #232a42;
+    background: #c4cfdf;
     border-radius: 999px;
-    border: 2px solid #06070c;
+    border: 2px solid #edf2fa;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #313a5c;
+    background: #aab9ce;
   }
 }
 
@@ -118,26 +122,33 @@
 
 @utility grid-floor {
   background-image:
-    linear-gradient(to right, rgba(124, 92, 255, 0.09) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(124, 92, 255, 0.09) 1px, transparent 1px);
-  background-size: 64px 64px;
+    linear-gradient(to right, rgba(109, 94, 252, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(8, 145, 178, 0.07) 1px, transparent 1px);
+  background-size: 56px 56px;
 }
 
 @utility text-gradient {
-  background-image: linear-gradient(100deg, #ffffff 0%, #c9c4ff 42%, #6fe6f7 100%);
+  background-image: linear-gradient(100deg, #111827 0%, #5b5bd6 45%, #0891b2 100%);
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
 }
 
 @utility panel {
-  background-image: linear-gradient(180deg, rgba(20, 25, 42, 0.86), rgba(9, 12, 21, 0.92));
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.86), rgba(246, 249, 255, 0.92));
   border: 1px solid var(--color-line);
   backdrop-filter: blur(14px);
+  box-shadow: 0 10px 40px rgba(15, 23, 42, 0.05);
 }
 
 @utility mask-fade-b {
   mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+}
+
+@utility aurora-bg {
+  background:
+    radial-gradient(600px 240px at 20% 20%, rgba(109, 94, 252, 0.14), transparent 70%),
+    radial-gradient(500px 220px at 80% 30%, rgba(8, 145, 178, 0.12), transparent 70%);
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -16,15 +16,15 @@ export const MONOGRAM_STROKE = 12;
 export const MONOGRAM_STROKE_COMPACT = 17;
 
 export const BRAND_COLORS = {
-  ink: "#05060a",
-  inkSoft: "#0a0d16",
-  line: "#1a2033",
-  chalk: "#eef1f8",
-  mute: "#8b93ab",
-  violet: "#7c5cff",
-  blue: "#4f9cf6",
-  cyan: "#22d3ee",
-  lime: "#b6f36b",
+  ink: "#f7f8fc",
+  inkSoft: "#eef2ff",
+  line: "#dbe2f0",
+  chalk: "#12172a",
+  mute: "#55607a",
+  violet: "#6d5efc",
+  blue: "#4f8df5",
+  cyan: "#0891b2",
+  lime: "#65a30d",
 } as const;
 
 /**

@@ -28,10 +28,10 @@ export function ContactSection({ email, dict }: { email: string | null; dict: Di
 
       <div className="shell">
         <Reveal>
-          <div className="relative overflow-hidden rounded-3xl border border-line/90 bg-ink-soft/60 px-6 py-14 text-center sm:px-14">
+          <div className="relative overflow-hidden rounded-3xl border border-line/90 bg-white/75 px-6 py-14 text-center shadow-[0_12px_40px_rgba(15,23,42,0.05)] backdrop-blur-sm sm:px-14">
             <div
               aria-hidden="true"
-              className="grid-floor pointer-events-none absolute inset-0 opacity-25 mask-fade-b"
+              className="grid-floor pointer-events-none absolute inset-0 opacity-35 mask-fade-b"
             />
 
             <p className="relative font-mono text-[0.65rem] tracking-[0.28em] text-cyan uppercase">
@@ -52,7 +52,7 @@ export function ContactSection({ email, dict }: { email: string | null; dict: Di
                   type="button"
                   onClick={copyEmail}
                   title={dict.contact.copyHint}
-                  className="group inline-flex items-center gap-2 rounded-full bg-chalk px-5 py-3 text-sm font-medium text-ink transition-transform hover:-translate-y-0.5"
+                  className="group inline-flex items-center gap-2 rounded-full bg-chalk px-5 py-3 text-sm font-medium text-ink shadow-[0_10px_30px_rgba(18,23,42,0.16)] transition-all duration-300 hover:-translate-y-0.5"
                 >
                   {copied ? dict.contact.copied : email}
                   <span aria-hidden="true" className="font-mono text-[0.65rem] text-ink/50">
@@ -65,7 +65,7 @@ export function ContactSection({ email, dict }: { email: string | null; dict: Di
                 href="https://github.com/raysnothing-sketch"
                 target="_blank"
                 rel="noreferrer noopener"
-                className="inline-flex items-center gap-2 rounded-full border border-line bg-ink-card/60 px-5 py-3 text-sm text-chalk transition-colors hover:border-violet/60"
+                className="inline-flex items-center gap-2 rounded-full border border-line bg-white/70 px-5 py-3 text-sm text-chalk shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-violet/40 hover:bg-white"
               >
                 <GithubMark className="size-4 text-mute" />
                 {dict.contact.github}

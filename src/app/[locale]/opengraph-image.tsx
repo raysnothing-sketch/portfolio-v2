@@ -42,7 +42,7 @@ export default async function OpengraphImage({
           padding: "64px 68px",
           backgroundColor: BRAND_COLORS.ink,
           backgroundImage:
-            "radial-gradient(circle at 8% -12%, rgba(124,92,255,0.34), transparent 46%), radial-gradient(circle at 96% 108%, rgba(34,211,238,0.20), transparent 44%)",
+            "radial-gradient(circle at 10% -10%, rgba(109,94,252,0.20), transparent 45%), radial-gradient(circle at 95% 105%, rgba(8,145,178,0.14), transparent 42%), linear-gradient(180deg, #fbfcff 0%, #f3f7fc 100%)",
           color: BRAND_COLORS.chalk,
           fontFamily: "sans-serif",
         }}

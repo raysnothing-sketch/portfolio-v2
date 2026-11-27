@@ -3,9 +3,9 @@ import { desc } from "drizzle-orm";
 
 import { db } from "@/lib/db";
 import { projects as projectsTable, type ProjectRow } from "@/lib/db/schema";
-import { getGithubRepos } from "@/lib/github";
+import { getGithubRepos, type GithubRepo } from "@/lib/github";
 import type { Locale } from "@/lib/i18n/config";
-import type { Accent, CategoryKey, ProfileStats, Project } from "@/lib/types";
+import type { Accent, CategoryKey, ProfileStats, Project, ProjectProof } from "@/lib/types";
 
 const ACCENTS: Accent[] = ["violet", "cyan", "lime"];
 
@@ -71,17 +71,66 @@ function normalizeCategory(value: string | null | undefined): CategoryKey {
   return CATEGORY_KEYS.includes(value as CategoryKey) ? (value as CategoryKey) : "product";
 }
 
-/** Tagline localisée, avec repli sur le français puis sur la description GitHub. */
-function pickTagline(
-  row: ProjectRow | undefined,
+function pickLocalized(
   locale: Locale,
-  fallback: string | null,
+  fr: string | null | undefined,
+  en: string | null | undefined,
+  de: string | null | undefined,
+  fallback = "",
 ): string {
-  if (!row) return fallback ?? "Projet open source.";
+  if (locale === "de" && de) return de;
+  if (locale === "en" && en) return en;
+  return fr ?? fallback;
+}
 
-  if (locale === "de" && row.taglineDe) return row.taglineDe;
-  if (locale === "en" && row.taglineEn) return row.taglineEn;
-  return row.tagline;
+function pickTagline(row: ProjectRow | undefined, locale: Locale, fallback: string | null): string {
+  if (!row) return fallback ?? "Projet open source.";
+  return pickLocalized(locale, row.tagline, row.taglineEn, row.taglineDe, fallback ?? "Projet open source.");
+}
+
+function parseProofs(value: string | null | undefined): ProjectProof[] {
+  if (!value) return [];
+  try {
+    const parsed: unknown = JSON.parse(value);
+    if (!Array.isArray(parsed)) return [];
+    return parsed
+      .filter((item): item is Record<string, unknown> => Boolean(item) && typeof item === "object")
+      .map((item) => {
+        const kind =
+          item.kind === "repo" ||
+          item.kind === "live" ||
+          item.kind === "case-study" ||
+          item.kind === "article" ||
+          item.kind === "demo"
+            ? item.kind
+            : "live";
+        return {
+          label: typeof item.label === "string" ? item.label : "Preuve",
+          url: typeof item.url === "string" ? item.url : "",
+          kind,
+        } satisfies ProjectProof;
+      })
+      .filter((item) => item.url.length > 0)
+      .slice(0, 4);
+  } catch {
+    return [];
+  }
+}
+
+function mergeProofs(
+  rowProofs: ProjectProof[],
+  repo: GithubRepo | null,
+  liveUrl: string | null,
+  repoUrl: string | null,
+): ProjectProof[] {
+  const proofs = [...rowProofs];
+  const has = (url: string | null | undefined) => Boolean(url && proofs.some((p) => p.url === url));
+  if (repoUrl && !has(repoUrl)) proofs.push({ label: "GitHub", url: repoUrl, kind: "repo" });
+  if (liveUrl && !has(liveUrl)) proofs.push({ label: "Live", url: liveUrl, kind: "live" });
+  if (repo?.htmlUrl && !has(repo.htmlUrl) && repo.htmlUrl !== repoUrl) {
+    proofs.push({ label: "Repository", url: repo.htmlUrl, kind: "repo" });
+  }
+  return proofs.slice(0, 4);
 }
 
 function yearOf(date: string | null): string | null {
@@ -126,7 +175,10 @@ export async function getProjects(locale: Locale): Promise<Project[]> {
 
     const derivedStack = [repo.language, ...repo.topics]
       .filter((item): item is string => Boolean(item))
-      .slice(0, 5);
+      .slice(0, 6);
+    const liveUrl = row?.liveUrl ?? (repo.homepage?.trim() ? repo.homepage.trim() : null);
+    const repoUrl = row?.repoUrl ?? repo.htmlUrl;
+    const tagline = pickTagline(row, locale, repo.description);
 
     return [
       {
@@ -134,18 +186,24 @@ export async function getProjects(locale: Locale): Promise<Project[]> {
         project: {
           slug: repo.name,
           title: row?.title ?? titleize(repo.name),
-          tagline: pickTagline(row, locale, repo.description),
+          tagline,
+          summary: pickLocalized(locale, row?.summary, row?.summaryEn, row?.summaryDe, tagline),
+          problem: pickLocalized(locale, row?.problem, row?.problemEn, row?.problemDe) || null,
+          approach: pickLocalized(locale, row?.approach, row?.approachEn, row?.approachDe) || null,
+          impact: pickLocalized(locale, row?.impact, row?.impactEn, row?.impactDe) || null,
           category: normalizeCategory(row?.category ?? "openSource"),
           stack: row ? parseStack(row.stack) : derivedStack,
-          liveUrl: row?.liveUrl ?? (repo.homepage?.trim() ? repo.homepage.trim() : null),
-          repoUrl: row?.repoUrl ?? repo.htmlUrl,
+          liveUrl,
+          repoUrl,
           accent: normalizeAccent(row?.accent, ACCENTS[index % ACCENTS.length]),
           featured: row?.featured ?? false,
           year: row?.year ?? yearOf(repo.createdAt),
           stars: repo.stars,
           language: repo.language,
-          updatedAt: repo.updatedAt,
+          topics: repo.topics.slice(0, 6),
+          updatedAt: repo.pushedAt || repo.updatedAt,
           source: "github" as const,
+          proofs: mergeProofs(parseProofs(row?.proofs), repo, liveUrl, repoUrl),
         },
       },
     ];
@@ -153,6 +211,7 @@ export async function getProjects(locale: Locale): Promise<Project[]> {
 
   const manual = rows.flatMap<{ project: Project; order: number }>((row, index) => {
     if (row.repo || row.hidden) return [];
+    const tagline = pickTagline(row, locale, row.tagline);
 
     return [
       {
@@ -160,7 +219,11 @@ export async function getProjects(locale: Locale): Promise<Project[]> {
         project: {
           slug: row.slug,
           title: row.title,
-          tagline: pickTagline(row, locale, row.tagline),
+          tagline,
+          summary: pickLocalized(locale, row.summary, row.summaryEn, row.summaryDe, tagline),
+          problem: pickLocalized(locale, row.problem, row.problemEn, row.problemDe) || null,
+          approach: pickLocalized(locale, row.approach, row.approachEn, row.approachDe) || null,
+          impact: pickLocalized(locale, row.impact, row.impactEn, row.impactDe) || null,
           category: normalizeCategory(row.category),
           stack: parseStack(row.stack),
           liveUrl: row.liveUrl,
@@ -170,8 +233,10 @@ export async function getProjects(locale: Locale): Promise<Project[]> {
           year: row.year ?? yearOf(row.updatedAt?.toISOString() ?? null),
           stars: 0,
           language: parseStack(row.stack)[0] ?? null,
+          topics: [],
           updatedAt: (row.updatedAt ?? new Date()).toISOString(),
           source: "manual" as const,
+          proofs: mergeProofs(parseProofs(row.proofs), null, row.liveUrl, row.repoUrl),
         },
       },
     ];

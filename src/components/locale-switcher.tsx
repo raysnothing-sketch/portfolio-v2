@@ -27,7 +27,7 @@ export function LocaleSwitcher({ locale, ariaLabel }: { locale: Locale; ariaLabe
 
   return (
     <nav aria-label={ariaLabel}>
-      <ul className="flex items-center gap-0.5 rounded-full border border-line/80 bg-ink-card/50 p-0.5">
+      <ul className="flex items-center gap-0.5 rounded-full border border-line/80 bg-white/70 p-0.5 shadow-sm backdrop-blur-sm">
         {locales.map((code) => {
           const active = code === locale;
           const href = `/${code}${rest}`;
@@ -42,8 +42,8 @@ export function LocaleSwitcher({ locale, ariaLabel }: { locale: Locale; ariaLabe
                 aria-current={active ? "true" : undefined}
                 onClick={(event) => keepAnchor(event, href)}
                 className={cn(
-                  "flex rounded-full px-2 py-1 font-mono text-[0.6rem] tracking-[0.08em] transition-colors",
-                  active ? "bg-chalk/95 text-ink" : "text-mute hover:bg-ink-soft hover:text-chalk",
+                  "flex rounded-full px-2 py-1 font-mono text-[0.6rem] tracking-[0.08em] transition-all duration-300",
+                  active ? "bg-chalk text-ink shadow-sm" : "text-mute hover:bg-white hover:text-chalk",
                 )}
               >
                 {localeShort[code]}

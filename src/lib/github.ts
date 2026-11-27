@@ -14,6 +14,7 @@ export type GithubRepo = {
   archived: boolean;
   updatedAt: string;
   createdAt: string;
+  pushedAt: string;
 };
 
 type RawRepo = {
@@ -28,6 +29,7 @@ type RawRepo = {
   archived: boolean;
   updated_at: string;
   created_at: string;
+  pushed_at: string;
 };
 
 /**
@@ -79,6 +81,7 @@ export async function getGithubRepos(): Promise<GithubRepo[]> {
         archived: repo.archived,
         updatedAt: repo.updated_at,
         createdAt: repo.created_at,
+        pushedAt: repo.pushed_at,
       }));
   } catch (error) {
     // Le build ne doit jamais casser à cause de l'API GitHub.

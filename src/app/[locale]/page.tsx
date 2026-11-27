@@ -4,6 +4,7 @@ import { ContactSection } from "@/components/contact-section";
 import { Hero } from "@/components/hero";
 import { Marquee } from "@/components/marquee";
 import { ProjectExplorer } from "@/components/project-explorer";
+import { ProofSection } from "@/components/proof-section";
 import { Reveal } from "@/components/reveal";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteNav } from "@/components/site-nav";
@@ -35,7 +36,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 <p className="mb-3 font-mono text-[0.65rem] tracking-[0.28em] text-cyan uppercase">
                   {dict.projects.kicker}
                 </p>
-                <h2 className="max-w-xl text-[clamp(1.9rem,3.6vw,2.7rem)] leading-[1.08] font-medium tracking-[-0.02em] text-balance">
+                <h2 className="max-w-2xl text-[clamp(1.9rem,3.6vw,2.7rem)] leading-[1.08] font-medium tracking-[-0.02em] text-balance">
                   {dict.projects.title}
                 </h2>
               </div>
@@ -47,10 +48,12 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </Reveal>
 
             <div className="mt-10">
-              <ProjectExplorer projects={projects} labels={dict.projects} />
+              <ProjectExplorer projects={projects} labels={dict.projects} locale={locale} />
             </div>
           </div>
         </section>
+
+        <ProofSection dict={dict} />
 
         <SystemSection dict={dict} />
 

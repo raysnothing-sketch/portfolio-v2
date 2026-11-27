@@ -51,9 +51,12 @@ export async function generateMetadata({
       "Next.js",
       "TypeScript",
       "React",
+      "Software Engineering",
+      "Cybersecurity",
+      "Cybersécurité",
+      "Cybersicherheit",
       "portfolio",
-      "product engineer",
-      "Produktentwickler",
+      "security by design",
       "Three.js",
     ],
     alternates: {
@@ -101,14 +104,15 @@ export default async function RootLayout({
       <body className="min-h-svh bg-ink text-chalk antialiased">
         <a
           href="#contenu"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-100 focus:rounded-full focus:bg-chalk focus:px-4 focus:py-2 focus:text-sm focus:text-ink"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-full focus:bg-chalk focus:px-4 focus:py-2 focus:text-sm focus:text-ink"
         >
           {dict.a11y.skip}
         </a>
 
-        <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_-10%,rgba(124,92,255,0.10),transparent_45%),radial-gradient(circle_at_85%_10%,rgba(34,211,238,0.07),transparent_40%)]" />
-          <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.015)_1px,transparent_1px)] bg-[size:100%_4px] opacity-40" />
+        <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_-10%,rgba(109,94,252,0.16),transparent_42%),radial-gradient(circle_at_85%_0%,rgba(8,145,178,0.12),transparent_38%),linear-gradient(180deg,#fbfcff_0%,#f4f7fc_100%)]" />
+          <div className="absolute -top-24 left-1/2 h-[34rem] w-[34rem] -translate-x-1/2 rounded-full bg-violet/10 blur-3xl animate-aurora" />
+          <div className="absolute inset-0 opacity-[0.35] [background-image:linear-gradient(rgba(18,23,42,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(18,23,42,0.03)_1px,transparent_1px)] [background-size:56px_56px]" />
         </div>
 
         {children}

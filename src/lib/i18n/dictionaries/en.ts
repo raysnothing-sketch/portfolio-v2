@@ -2,33 +2,39 @@ import type { Dictionary } from "@/lib/i18n/dictionaries/fr";
 
 export const en: Dictionary = {
   meta: {
-    title: "GaZaRa — Product engineer",
-    role: "Product engineer",
+    title: "GaZaRa — Software Engineering & Cybersecurity",
+    role: "Software Engineer & Cybersecurity",
     description:
-      "Portfolio of GaZaRa — product engineer. Next.js applications, edge architectures and 3D interfaces, synced from GitHub.",
-    ogHeadline: ["I build web", "products that hold up."],
-    ogStack: "Next.js · TypeScript · Turso · Three.js",
+      "Portfolio of GaZaRa, focused on software engineering and cybersecurity. Next.js/TypeScript projects, edge architectures, technical evidence, interactive demos, and impact-oriented documentation.",
+    ogHeadline: ["Software engineering", "& cybersecurity."],
+    ogStack: "Next.js · TypeScript · Security · Edge · Three.js",
   },
 
   nav: {
     aria: "Main navigation",
     brand: "GaZaRa",
-    projects: "Work",
-    system: "System",
+    projects: "Projects",
+    system: "Method",
+    proof: "Evidence",
     contact: "Contact",
-    available: "Available",
+    available: "Open to internships/apprenticeships",
     language: "Change language",
   },
 
   hero: {
-    eyebrowLeft: "Product engineering",
-    eyebrowRight: "Web · TypeScript · Edge",
-    titleLines: ["I build", "web products", "that hold up under load."],
+    eyebrowLeft: "Software Engineering & Cybersecurity",
+    eyebrowRight: "Next.js · TypeScript · Edge · Security",
+    titleLines: ["I build", "reliable, secure,", "measurable web products."],
     description:
-      "From prototype to deployment: fast, fully typed Next.js applications on edge databases. Fewer layers, more precision.",
-    primaryCta: "Explore the work",
-    secondaryCta: "View code",
+      "Student and product-minded engineer focused on Software Engineering & Cybersecurity. I build performant Next.js applications, document technical decisions, and back every project with concrete evidence: code, demos, architecture, and impact.",
+    primaryCta: "View projects",
+    secondaryCta: "Explore GitHub",
     scroll: "Scroll",
+    proofStrip: [
+      "Projects synced from GitHub",
+      "Technical case studies",
+      "Security-by-design mindset",
+    ],
     stats: {
       repos: "Public repos",
       stars: "Stars",
@@ -38,18 +44,26 @@ export const en: Dictionary = {
   },
 
   projects: {
-    kicker: "01 — Index",
-    title: "Shipped projects, from prototype to production.",
-    sync: "GitHub sync · 1 h",
+    kicker: "01 — Projects & evidence",
+    title: "Documented projects with context, technical choices, and proof.",
+    sync: "GitHub sync · 1h cache",
     all: "All",
     empty: "No projects in this category yet.",
     code: "Code",
-    view: "Visit",
+    view: "Demo / Live",
+    caseStudy: "Details",
+    close: "Close",
+    problem: "Problem",
+    approach: "Technical approach",
+    impact: "Impact / outcome",
+    proofs: "Evidence",
+    stack: "Stack",
     featured: "Featured",
     starsUnit: "stars",
+    updated: "Updated",
     categories: {
       ai: "AI & automation",
-      security: "Security",
+      security: "Cybersecurity",
       education: "Education & security",
       commerce: "Platforms & commerce",
       institutional: "Institutional",
@@ -59,11 +73,54 @@ export const en: Dictionary = {
     },
   },
 
-  system: {
-    kicker: "02 — System",
-    title: "The method behind the interfaces.",
+  proof: {
+    kicker: "02 — Evidence & specialization",
+    title: "Software Engineering & Cybersecurity, with an evidence-first approach.",
     intro:
-      "Three constraints I hold myself to on every project: understand the domain, shrink the technical surface, keep every decision reversible.",
+      "I don't just show screens: I show how a system is designed, secured, tested, and delivered. The goal is to be clear for both technical recruiters and admissions reviewers.",
+    pillars: [
+      {
+        title: "Software engineering",
+        body:
+          "Clear architecture, strict typing, reusable components, separation of concerns, and controlled technical debt.",
+        evidence: ["Next.js App Router", "Strict TypeScript", "Zod validation", "Tests & CI"],
+      },
+      {
+        title: "Applied cybersecurity",
+        body:
+          "Reduced attack surface, input validation, safe secret handling, and least-privilege principles.",
+        evidence: ["OWASP mindset", "Server-side validation", "Headers & CSP", "Least privilege"],
+      },
+      {
+        title: "Delivery & communication",
+        body:
+          "Every project is backed by evidence: repository, demo, documentation, technical decisions, and improvement areas.",
+        evidence: ["GitHub sync", "Case studies", "Interactive demos", "Documentation"],
+      },
+    ],
+    githubTitle: "Real GitHub signal",
+    githubBody:
+      "Public repositories, languages, stars, and update dates are synced automatically to reflect real activity.",
+    demoTitle: "Interactive demo",
+    demoBody:
+      "A small client-side audit illustrates the security mindset: check, explain, then propose a concrete action.",
+    demoChecks: [
+      { id: "https", label: "HTTPS active", detail: "Transport is encrypted." },
+      { id: "headers", label: "Security headers", detail: "CSP, X-Content-Type-Options, frame protection." },
+      { id: "validation", label: "Input validation", detail: "Zod on the server before any mutation." },
+      { id: "secrets", label: "Secrets protected", detail: "No secrets exposed to the client." },
+    ],
+    demoButton: "Run audit",
+    demoRunning: "Running audit…",
+    demoResult: "Result",
+    demoScore: "Posture score",
+  },
+
+  system: {
+    kicker: "03 — Method",
+    title: "A readable, repeatable way of working.",
+    intro:
+      "I favor systems that are simple to explain, maintain, and secure. Every decision should be technically justifiable.",
     principles: [
       {
         title: "Readable architecture",
@@ -74,40 +131,40 @@ export const en: Dictionary = {
       {
         title: "Measured performance",
         body:
-          "Bundle budgets, 3D rendering paused off-screen, optimised images, per-profile caching. Measure first, optimise second.",
+          "Bundle budgets, 3D rendering paused off-screen, optimized images, per-profile caching. Measure first, optimize second.",
         tags: ["Core Web Vitals", "ISR", "Lazy 3D"],
       },
       {
         title: "Secure by default",
         body:
           "Zod validation at every boundary, secrets kept off the client, data derived on the server. A form is never a source of truth.",
-        tags: ["Zod", "Least privilege", "TLS"],
+        tags: ["Zod", "Least privilege", "Secure defaults"],
       },
     ],
-    treeCaption: "file tree — this is what actually ships",
+    treeCaption: "file tree — real project structure",
     tree: `portfolio-v2
-├─ src/app/[locale]/   RSC · Server Actions · metadata
-├─ src/lib/github.ts   repo sync (1 h cache)
+├─ src/app/[locale]/   RSC · metadata · i18n
+├─ src/lib/github.ts   GitHub sync (1h cache)
+├─ src/lib/projects.ts GitHub ↔ Turso merge + evidence
 ├─ src/lib/i18n/       DE · EN · FR dictionaries
-├─ src/lib/db/         Turso libSQL · Drizzle ORM
-├─ src/components/     Three.js · Motion · Tailwind v4
-└─ drizzle/            versioned schema + seed`,
+├─ src/components/     accessible UI · Motion · Three.js
+└─ src/lib/db/         Turso libSQL · Drizzle ORM`,
   },
 
   contact: {
-    kicker: "03 — Contact",
-    title: "Got a system to build?",
+    kicker: "04 — Contact",
+    title: "Let's talk about a project, internship, or apprenticeship.",
     body:
-      "Available for product work, architecture overhauls and ambitious prototypes. Reply within 48 hours.",
+      "I'm comfortable speaking with both technical recruiters and admissions reviewers. I can walk through architecture choices, security approach, and measurable outcomes.",
     copied: "Email copied",
     copyHint: "Copy email",
-    github: "Reach me on GitHub",
-    location: "Europe · Remote",
+    github: "View my GitHub",
+    location: "Europe · Remote / hybrid",
   },
 
   footer: {
     brand: "GaZaRa — Portfolio / 2026",
-    builtWith: "Next.js 16 · Turso · Three.js · Motion",
+    builtWith: "Next.js 16 · Turso · Three.js · Motion · Accessibility",
     views: "views",
     top: "Top",
   },

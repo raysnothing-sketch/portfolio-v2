@@ -44,11 +44,11 @@ function Dust({ count = 800 }: { count?: number }) {
         <bufferAttribute attach="attributes-position" args={[positions, 3]} />
       </bufferGeometry>
       <pointsMaterial
-        color="#9fe8ff"
-        size={0.026}
+        color="#0891b2"
+        size={0.024}
         sizeAttenuation
         transparent
-        opacity={0.7}
+        opacity={0.45}
         depthWrite={false}
       />
     </points>
@@ -69,22 +69,22 @@ function Knot() {
     <group position={[0, 0.1, 0]}>
       <mesh ref={ref}>
         <torusKnotGeometry args={[0.98, 0.3, 200, 26, 2, 3]} />
-        <meshBasicMaterial color="#8b6dff" wireframe transparent opacity={0.38} />
+        <meshBasicMaterial color="#6d5efc" wireframe transparent opacity={0.28} />
       </mesh>
 
       <mesh>
         <torusKnotGeometry args={[0.98, 0.3, 120, 16, 2, 3]} />
-        <meshBasicMaterial color="#22d3ee" wireframe transparent opacity={0.12} />
+        <meshBasicMaterial color="#0891b2" wireframe transparent opacity={0.16} />
       </mesh>
 
       <mesh scale={0.55}>
         <icosahedronGeometry args={[1, 1]} />
-        <meshBasicMaterial color="#0b1020" transparent opacity={0.9} />
+        <meshBasicMaterial color="#ffffff" transparent opacity={0.72} />
       </mesh>
 
       <mesh scale={3.6}>
         <sphereGeometry args={[1, 24, 24]} />
-        <meshBasicMaterial color="#5b3dff" transparent opacity={0.05} depthWrite={false} />
+        <meshBasicMaterial color="#8b7cff" transparent opacity={0.06} depthWrite={false} />
       </mesh>
     </group>
   );
@@ -134,7 +134,7 @@ export function HeroScene() {
           <Knot />
           <Dust />
         </Rig>
-        <gridHelper args={[34, 34, "#1d2540", "#0d1222"]} position={[0, -2.35, 0]} />
+        <gridHelper args={[34, 34, "#c7d2e3", "#dfe7f3"]} position={[0, -2.35, 0]} />
       </Canvas>
     </div>
   );

@@ -13,9 +13,11 @@ const ALL = "all" as const;
 export function ProjectExplorer({
   projects,
   labels,
+  locale,
 }: {
   projects: Project[];
   labels: Dictionary["projects"];
+  locale: string;
 }) {
   const reduce = useReducedMotion();
   const [active, setActive] = useState<CategoryKey | typeof ALL>(ALL);
@@ -59,10 +61,10 @@ export function ProjectExplorer({
               aria-selected={selected}
               onClick={() => setActive(tab.key)}
               className={cn(
-                "relative rounded-full border px-3.5 py-1.5 text-xs transition-colors",
+                "relative rounded-full border px-3.5 py-1.5 text-xs transition-all duration-300",
                 selected
-                  ? "border-violet/60 bg-violet/12 text-chalk"
-                  : "border-line/80 bg-ink-card/40 text-mute hover:border-line hover:text-chalk",
+                  ? "border-violet/40 bg-violet/10 text-chalk shadow-sm"
+                  : "border-line/80 bg-white/60 text-mute hover:-translate-y-0.5 hover:border-violet/25 hover:text-chalk",
               )}
             >
               {tab.label}
@@ -85,7 +87,7 @@ export function ProjectExplorer({
               exit={reduce ? undefined : { opacity: 0, scale: 0.97, y: -8 }}
               transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
             >
-              <ProjectCard project={project} index={index} labels={labels} />
+              <ProjectCard project={project} index={index} labels={labels} locale={locale} />
             </motion.div>
           ))}
         </AnimatePresence>

@@ -4,7 +4,7 @@ import type { Dictionary } from "@/lib/i18n";
 
 export function SiteFooter({ dict }: { dict: Dictionary }) {
   return (
-    <footer className="border-t border-line/70 bg-ink-soft/30">
+    <footer className="border-t border-line/70 bg-white/45 backdrop-blur-sm">
       <div className="shell flex flex-col gap-6 py-10 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-col gap-2">
           <p className="font-mono text-[0.65rem] tracking-[0.22em] text-mute/70 uppercase">
