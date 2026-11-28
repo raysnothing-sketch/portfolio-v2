@@ -67,45 +67,40 @@ const PROJECTS: Seed[] = [
     slug: "ai-ugc-studio",
     repo: "ai-ugc-studio",
     title: "AI UGC Studio",
-    tagline: "AI-assisted marketing production platform for scripts, UGC, and video workflows.",
+    tagline: "Plateforme de production marketing assistée par IA pour scripts, UGC et workflows vidéo.",
     taglineEn: "AI-assisted marketing production platform for scripts, UGC, and video workflows.",
     taglineDe: "KI-gestützte Marketingplattform für Skripte, UGC und Video-Workflows.",
     summary:
-      "A private web application for creators and marketers that brings UGC production, video workflows, creative assets, and project tracking into one place.",
+      "Application web privée pour créateurs et marketeurs qui réunit la production UGC, les workflows vidéo, les assets créatifs et le suivi de projet au même endroit.",
     summaryEn:
       "A private web application for creators and marketers that brings UGC production, video workflows, creative assets, and project tracking into one place.",
     summaryDe:
       "Eine private Webanwendung für Creator und Marketer, die UGC-Produktion, Video-Workflows, Creative Assets und Projekttracking an einem Ort bündelt.",
     problem:
-      "Marketing content production often requires multiple disconnected tools, making workflows slower and harder to manage.",
+      "La production de contenu marketing repose souvent sur plusieurs outils déconnectés, ce qui ralentit les workflows et complique la gestion.",
     problemEn:
       "Marketing content production often requires multiple disconnected tools, making workflows slower and harder to manage.",
     problemDe:
       "Die Produktion von Marketinginhalten erfordert oft mehrere getrennte Tools, was Abläufe verlangsamt und schwerer managebar macht.",
     approach:
-      "Built as a modular Next.js/TypeScript application with server-side validation, secure sessions, asset handling, and integrations for AI media workflows.",
+      "Construite comme une application Next.js/TypeScript modulaire avec validation côté serveur, sessions sécurisées, gestion d'assets et intégrations pour les workflows médias IA.",
     approachEn:
       "Built as a modular Next.js/TypeScript application with server-side validation, secure sessions, asset handling, and integrations for AI media workflows.",
     approachDe:
       "Als modulare Next.js/TypeScript-Anwendung mit serverseitiger Validierung, sicheren Sessions, Asset-Handling und Integrationen für KI-Media-Workflows umgesetzt.",
     impact:
-      "Provides a unified workspace from product analysis to deliverable packaging, with practical controls around inputs and uploads.",
+      "Offre un espace de travail unifié, de l'analyse produit au packaging des livrables, avec des contrôles pratiques sur les entrées et les uploads.",
     impactEn:
       "Provides a unified workspace from product analysis to deliverable packaging, with practical controls around inputs and uploads.",
     impactDe:
       "Bietet einen einheitlichen Arbeitsbereich von der Produktanalyse bis zum Deliverable-Packaging, mit praktischen Kontrollen für Eingaben und Uploads.",
     contribution:
-      "Designed and implemented the product structure, core workflows, and integrations across the application.",
+      "Conception et implémentation de la structure produit, des workflows principaux et des intégrations dans l'application.",
     contributionEn:
       "Designed and implemented the product structure, core workflows, and integrations across the application.",
     contributionDe:
       "Konzeption und Umsetzung der Produktstruktur, zentralen Workflows und Integrationen in der Anwendung.",
-    features: [
-      "UGC and marketing script workflows",
-      "Video and creative asset production modules",
-      "Client/project organization",
-      "Server-side validation and secure upload handling",
-    ],
+    features: ["Workflows de scripts UGC et marketing", "Modules de production vidéo et d'assets créatifs", "Organisation clients/projets", "Validation côté serveur et gestion sécurisée des uploads"],
     featuresEn: [
       "UGC and marketing script workflows",
       "Video and creative asset production modules",
@@ -137,45 +132,40 @@ const PROJECTS: Seed[] = [
     slug: "dsh-trainer",
     repo: "dsh-trainer",
     title: "DSH Trainer",
-    tagline: "Standalone DSH exam preparation app with reading, listening, speaking, and writing modules.",
+    tagline: "Application autonome de préparation au DSH avec modules de lecture, écoute, expression orale et écrite.",
     taglineEn: "Standalone DSH exam preparation app with reading, listening, speaking, and writing modules.",
     taglineDe: "Eigenständige DSH-Vorbereitungs-App mit Modulen für Lesen, Hören, Sprechen und Schreiben.",
     summary:
-      "A focused web app for Deutsche Sprachprüfung für den Hochschulzugang (DSH) preparation, with localized UI and structured German learning content.",
+      "Application web dédiée à la préparation de la Deutsche Sprachprüfung für den Hochschulzugang (DSH), avec interface localisée et contenu d'apprentissage structuré en allemand.",
     summaryEn:
       "A focused web app for Deutsche Sprachprüfung für den Hochschulzugang (DSH) preparation, with localized UI and structured German learning content.",
     summaryDe:
       "Eine fokussierte Web-App zur Vorbereitung auf die Deutsche Sprachprüfung für den Hochschulzugang (DSH) mit lokalisierter UI und strukturierten deutschen Lerninhalten.",
     problem:
-      "DSH candidates need structured practice across multiple exam skills without juggling disconnected resources.",
+      "Les candidats au DSH ont besoin d'un entraînement structuré sur plusieurs compétences, sans devoir jongler entre des ressources dispersées.",
     problemEn:
       "DSH candidates need structured practice across multiple exam skills without juggling disconnected resources.",
     problemDe:
       "DSH-Kandidierende brauchen strukturiertes Training über mehrere Prüfungsbereiche hinweg, ohne zwischen verstreuten Ressourcen zu wechseln.",
     approach:
-      "Implemented as a standalone TypeScript web app with exam simulations, skill modules, browser speech features, and a clear content structure.",
+      "Implémentée comme une application web TypeScript autonome avec simulations d'examen, modules par compétence, fonctions vocales du navigateur et structure de contenu claire.",
     approachEn:
       "Implemented as a standalone TypeScript web app with exam simulations, skill modules, browser speech features, and a clear content structure.",
     approachDe:
       "Als eigenständige TypeScript-Web-App mit Prüfungssimulationen, Skill-Modulen, Browser-Sprachfunktionen und klarer Inhaltsstruktur umgesetzt.",
     impact:
-      "Brings reading, listening, speaking, writing, and learning resources into one consistent DSH preparation experience.",
+      "Réunit lecture, écoute, expression orale, écrite et ressources d'apprentissage dans une expérience de préparation DSH cohérente.",
     impactEn:
       "Brings reading, listening, speaking, writing, and learning resources into one consistent DSH preparation experience.",
     impactDe:
       "Bündelt Lesen, Hören, Sprechen, Schreiben und Lernressourcen in einer konsistenten DSH-Vorbereitungserfahrung.",
     contribution:
-      "Built the application structure, content modules, and exam-practice flows as a standalone product.",
+      "Construction de la structure applicative, des modules de contenu et des parcours d'entraînement à l'examen en tant que produit autonome.",
     contributionEn:
       "Built the application structure, content modules, and exam-practice flows as a standalone product.",
     contributionDe:
       "Aufbau der Anwendungsstruktur, Inhaltsmodule und Prüfungsabläufe als eigenständiges Produkt.",
-    features: [
-      "20 reading/scientific language simulations",
-      "Listening practice with browser speech synthesis",
-      "Speaking and writing practice modules",
-      "Localized UI (DE/EN/FR)",
-    ],
+    features: ["20 simulations de lecture/structures scientifiques", "Entraînement à l'écoute avec synthèse vocale du navigateur", "Modules d'entraînement à l'oral et à l'écrit", "Interface localisée (DE/EN/FR)"],
     featuresEn: [
       "20 reading/scientific language simulations",
       "Listening practice with browser speech synthesis",
@@ -207,45 +197,40 @@ const PROJECTS: Seed[] = [
     slug: "raylab",
     repo: "raylab",
     title: "RayLab",
-    tagline: "Cybersecurity and CS learning platform with paths, labs, quizzes, and career tools.",
+    tagline: "Plateforme d'apprentissage cybersécurité et informatique avec parcours, labs, quiz et outils carrière.",
     taglineEn: "Cybersecurity and CS learning platform with paths, labs, quizzes, and career tools.",
     taglineDe: "Lernplattform für Cybersicherheit und Informatik mit Pfaden, Labs, Quiz und Karriere-Tools.",
     summary:
-      "An educational platform that connects learning, practice, projects, and career preparation in one structured experience.",
+      "Plateforme éducative qui relie apprentissage, pratique, projets et préparation carrière dans une expérience structurée.",
     summaryEn:
       "An educational platform that connects learning, practice, projects, and career preparation in one structured experience.",
     summaryDe:
       "Eine Lernplattform, die Lernen, Praxis, Projekte und Karrierevorbereitung in einer strukturierten Erfahrung verbindet.",
     problem:
-      "Learners often have to split theory, hands-on practice, and career preparation across separate tools.",
+      "Les apprenants doivent souvent répartir théorie, pratique et préparation carrière entre plusieurs outils séparés.",
     problemEn:
       "Learners often have to split theory, hands-on practice, and career preparation across separate tools.",
     problemDe:
       "Lernende müssen Theorie, praktische Übungen und Karrierevorbereitung oft auf verschiedene Tools verteilen.",
     approach:
-      "Built with Next.js and Turso, combining modular learning paths, interactive exercises, quizzes, project areas, and career-oriented features.",
+      "Construite avec Next.js et Turso, en combinant parcours modulaires, exercices interactifs, quiz, espaces projets et fonctionnalités orientées carrière.",
     approachEn:
       "Built with Next.js and Turso, combining modular learning paths, interactive exercises, quizzes, project areas, and career-oriented features.",
     approachDe:
       "Mit Next.js und Turso umgesetzt, inklusive modularer Lernpfade, interaktiver Übungen, Quiz, Projektbereiche und karriereorientierter Funktionen.",
     impact:
-      "Creates a single place to learn, practice, and track progress from study to career-oriented outputs.",
+      "Crée un espace unique pour apprendre, pratiquer et suivre sa progression, de l'étude aux livrables orientés carrière.",
     impactEn:
       "Creates a single place to learn, practice, and track progress from study to career-oriented outputs.",
     impactDe:
       "Schafft einen zentralen Ort zum Lernen, Üben und Fortschritts-Tracking – vom Studium bis zu karriereorientierten Ergebnissen.",
     contribution:
-      "Designed and developed the platform structure, learning modules, and product experience.",
+      "Conception et développement de la structure de la plateforme, des modules d'apprentissage et de l'expérience produit.",
     contributionEn:
       "Designed and developed the platform structure, learning modules, and product experience.",
     contributionDe:
       "Konzeption und Entwicklung der Plattformstruktur, Lernmodule und Produkterfahrung.",
-    features: [
-      "Modular learning paths and lesson reader",
-      "Interactive labs, quizzes, and projects",
-      "Career tools including ATS CV support",
-      "Progress dashboard",
-    ],
+    features: ["Parcours modulaires et lecteur de leçons", "Labs interactifs, quiz et projets", "Outils carrière dont support CV ATS", "Tableau de bord de progression"],
     featuresEn: [
       "Modular learning paths and lesson reader",
       "Interactive labs, quizzes, and projects",
@@ -277,45 +262,40 @@ const PROJECTS: Seed[] = [
     slug: "portfolio-v2",
     repo: "portfolio-v2",
     title: "Portfolio V2",
-    tagline: "Personal portfolio built with Next.js, TypeScript, Turso, and GitHub-synced project data.",
+    tagline: "Portfolio personnel construit avec Next.js, TypeScript, Turso et données projet synchronisées depuis GitHub.",
     taglineEn: "Personal portfolio built with Next.js, TypeScript, Turso, and GitHub-synced project data.",
     taglineDe: "Persönliches Portfolio mit Next.js, TypeScript, Turso und GitHub-synchronisierten Projektdaten.",
     summary:
-      "A personal portfolio that presents projects, technical approach, and learning direction with a premium, responsive UI.",
+      "Portfolio personnel qui présente des projets, une approche technique et une direction d'apprentissage dans une interface premium et responsive.",
     summaryEn:
       "A personal portfolio that presents projects, technical approach, and learning direction with a premium, responsive UI.",
     summaryDe:
       "Ein persönliches Portfolio, das Projekte, technische Arbeitsweise und Lernrichtung in einem hochwertigen, responsiven UI präsentiert.",
     problem:
-      "A generic portfolio often fails to clearly communicate real projects, technical decisions, and growth direction.",
+      "Un portfolio générique communique souvent mal les projets réels, les décisions techniques et la trajectoire de progression.",
     problemEn:
       "A generic portfolio often fails to clearly communicate real projects, technical decisions, and growth direction.",
     problemDe:
       "Ein generisches Portfolio vermittelt oft nicht klar genug echte Projekte, technische Entscheidungen und Entwicklungsrichtung.",
     approach:
-      "Built with Next.js App Router, TypeScript, Tailwind, Motion, Three.js, Turso/Drizzle, and GitHub data synchronization.",
+      "Construit avec Next.js App Router, TypeScript, Tailwind, Motion, Three.js, Turso/Drizzle et synchronisation des données GitHub.",
     approachEn:
       "Built with Next.js App Router, TypeScript, Tailwind, Motion, Three.js, Turso/Drizzle, and GitHub data synchronization.",
     approachDe:
       "Umgesetzt mit Next.js App Router, TypeScript, Tailwind, Motion, Three.js, Turso/Drizzle und GitHub-Datensynchronisierung.",
     impact:
-      "Provides a clear, maintainable portfolio foundation for presenting work, skills, and learning trajectory.",
+      "Offre une base de portfolio claire et maintenable pour présenter le travail, les compétences et la trajectoire d'apprentissage.",
     impactEn:
       "Provides a clear, maintainable portfolio foundation for presenting work, skills, and learning trajectory.",
     impactDe:
       "Bietet eine klare, wartbare Portfolio-Basis zur Darstellung von Arbeit, Fähigkeiten und Lernpfad.",
     contribution:
-      "Designed and implemented the UI, content structure, data model, i18n, and GitHub/Turso integration.",
+      "Conception et implémentation de l'UI, de la structure de contenu, du modèle de données, de l'i18n et de l'intégration GitHub/Turso.",
     contributionEn:
       "Designed and implemented the UI, content structure, data model, i18n, and GitHub/Turso integration.",
     contributionDe:
       "Design und Umsetzung von UI, Inhaltsstruktur, Datenmodell, i18n sowie GitHub/Turso-Integration.",
-    features: [
-      "Responsive multilingual portfolio (EN/DE/FR)",
-      "GitHub-synced project data with DB overrides",
-      "Project case-study presentation",
-      "SEO metadata and Open Graph support",
-    ],
+    features: ["Portfolio multilingue responsive (EN/DE/FR)", "Données projet synchronisées GitHub avec overrides DB", "Présentation des projets en cas d'étude", "Métadonnées SEO et support Open Graph"],
     featuresEn: [
       "Responsive multilingual portfolio (EN/DE/FR)",
       "GitHub-synced project data with DB overrides",
@@ -347,45 +327,40 @@ const PROJECTS: Seed[] = [
     slug: "raylearn-web",
     repo: null,
     title: "RayLearn",
-    tagline: "Multilingual 3D e-commerce experience with product flow and Mobile Money integration.",
+    tagline: "Expérience e-commerce 3D multilingue avec parcours produit et intégration Mobile Money.",
     taglineEn: "Multilingual 3D e-commerce experience with product flow and Mobile Money integration.",
     taglineDe: "Mehrsprachiges 3D-E-Commerce-Erlebnis mit Produktflow und Mobile-Money-Integration.",
     summary:
-      "An experimental e-commerce product combining an immersive 3D interface, multilingual content, and a practical purchase flow.",
+      "Produit e-commerce expérimental combinant interface 3D immersive, contenu multilingue et parcours d'achat pratique.",
     summaryEn:
       "An experimental e-commerce product combining an immersive 3D interface, multilingual content, and a practical purchase flow.",
     summaryDe:
       "Ein experimentelles E-Commerce-Produkt mit immersivem 3D-Interface, mehrsprachigen Inhalten und praktischem Kaufablauf.",
     problem:
-      "Presenting products in an engaging way while keeping the buying journey clear and usable.",
+      "Présenter des produits de manière engageante tout en gardant un parcours d'achat clair et utilisable.",
     problemEn:
       "Presenting products in an engaging way while keeping the buying journey clear and usable.",
     problemDe:
       "Produkte ansprechend präsentieren und gleichzeitig den Kaufprozess klar und nutzbar halten.",
     approach:
-      "Used Next.js, Three.js, and Drizzle to build an interactive storefront adapted to a Mobile Money context.",
+      "Utilisation de Next.js, Three.js et Drizzle pour construire une vitrine interactive adaptée à un contexte Mobile Money.",
     approachEn:
       "Used Next.js, Three.js, and Drizzle to build an interactive storefront adapted to a Mobile Money context.",
     approachDe:
       "Mit Next.js, Three.js und Drizzle einen interaktiven Shop umgesetzt, angepasst an einen Mobile-Money-Kontext.",
     impact:
-      "Demonstrates an immersive product experience that still addresses real purchase-flow constraints.",
+      "Démontre une expérience produit immersive qui répond tout de même à des contraintes réelles de parcours d'achat.",
     impactEn:
       "Demonstrates an immersive product experience that still addresses real purchase-flow constraints.",
     impactDe:
       "Zeigt ein immersives Produkterlebnis, das dennoch reale Anforderungen des Kaufprozesses berücksichtigt.",
     contribution:
-      "Implemented the product experience, 3D presentation, and commerce flow integration.",
+      "Implémentation de l'expérience produit, de la présentation 3D et de l'intégration du flux e-commerce.",
     contributionEn:
       "Implemented the product experience, 3D presentation, and commerce flow integration.",
     contributionDe:
       "Umsetzung der Produkterfahrung, 3D-Präsentation und Integration des Commerce-Flows.",
-    features: [
-      "3D product presentation",
-      "Multilingual user experience",
-      "Purchase flow with Mobile Money context",
-      "Edge-oriented deployment",
-    ],
+    features: ["Présentation produit en 3D", "Expérience utilisateur multilingue", "Parcours d'achat adapté au contexte Mobile Money", "Déploiement orienté edge"],
     featuresEn: [
       "3D product presentation",
       "Multilingual user experience",
@@ -414,45 +389,40 @@ const PROJECTS: Seed[] = [
     slug: "deutschcampus-sciences",
     repo: null,
     title: "DeutschCampus Sciences",
-    tagline: "STEM orientation portal for scientific studies in Germany.",
+    tagline: "Portail d'orientation STEM pour les études scientifiques en Allemagne.",
     taglineEn: "STEM orientation portal for scientific studies in Germany.",
     taglineDe: "MINT-Orientierungsportal für naturwissenschaftliche Studiengänge in Deutschland.",
     summary:
-      "An information portal that helps students explore STEM study paths and orientation content related to Germany.",
+      "Portail d'information qui aide les étudiants à explorer les parcours STEM et les contenus d'orientation liés à l'Allemagne.",
     summaryEn:
       "An information portal that helps students explore STEM study paths and orientation content related to Germany.",
     summaryDe:
       "Ein Informationsportal, das Studierenden hilft, MINT-Studienwege und Orientierungsinhalte rund um Deutschland zu erkunden.",
     problem:
-      "Orientation information for studying in Germany can be scattered and difficult to compare.",
+      "Les informations d'orientation pour étudier en Allemagne peuvent être dispersées et difficiles à comparer.",
     problemEn:
       "Orientation information for studying in Germany can be scattered and difficult to compare.",
     problemDe:
       "Orientierungsinformationen zum Studium in Deutschland sind oft verstreut und schwer vergleichbar.",
     approach:
-      "Built a React/Tailwind frontend deployed on Netlify Edge for fast access to structured orientation content.",
+      "Construction d'un frontend React/Tailwind déployé sur Netlify Edge pour un accès rapide à un contenu d'orientation structuré.",
     approachEn:
       "Built a React/Tailwind frontend deployed on Netlify Edge for fast access to structured orientation content.",
     approachDe:
       "Ein React/Tailwind-Frontend auf Netlify Edge entwickelt, für schnellen Zugriff auf strukturierte Orientierungsinhalte.",
     impact:
-      "Makes STEM orientation content more accessible and easier to navigate for interested students.",
+      "Rend le contenu d'orientation STEM plus accessible et plus facile à parcourir pour les étudiants intéressés.",
     impactEn:
       "Makes STEM orientation content more accessible and easier to navigate for interested students.",
     impactDe:
       "Macht MINT-Orientierungsinhalte zugänglicher und leichter navigierbar für interessierte Studierende.",
     contribution:
-      "Built the frontend structure, content presentation, and deployment setup.",
+      "Construction de la structure frontend, de la présentation du contenu et de la configuration de déploiement.",
     contributionEn:
       "Built the frontend structure, content presentation, and deployment setup.",
     contributionDe:
       "Aufbau der Frontend-Struktur, Inhaltsdarstellung und Deployment-Konfiguration.",
-    features: [
-      "STEM orientation content structure",
-      "Fast edge deployment",
-      "Responsive content navigation",
-      "Clear information presentation",
-    ],
+    features: ["Structure de contenu d'orientation STEM", "Déploiement edge rapide", "Navigation responsive du contenu", "Présentation claire de l'information"],
     featuresEn: [
       "STEM orientation content structure",
       "Fast edge deployment",
@@ -481,45 +451,40 @@ const PROJECTS: Seed[] = [
     slug: "kamfrifood",
     repo: null,
     title: "KamfriFood",
-    tagline: "Food ordering web app with authentication, catalog, and edge-backed data.",
+    tagline: "Application web de commande alimentaire avec authentification, catalogue et données edge.",
     taglineEn: "Food ordering web app with authentication, catalog, and edge-backed data.",
     taglineDe: "Web-App für Essensbestellungen mit Authentifizierung, Katalog und Edge-Datenbank.",
     summary:
-      "A web ordering application focused on simple mobile-friendly ordering with account and data management.",
+      "Application de commande web axée sur un parcours simple et mobile-friendly avec gestion des comptes et des données.",
     summaryEn:
       "A web ordering application focused on simple mobile-friendly ordering with account and data management.",
     summaryDe:
       "Eine Web-Bestellanwendung mit Fokus auf einfache, mobilefreundliche Bestellungen inkl. Konto- und Datenverwaltung.",
     problem:
-      "Food ordering needs a simple flow that works well on mobile while handling accounts and data reliably.",
+      "La commande alimentaire nécessite un flux simple, efficace sur mobile, tout en gérant comptes et données de manière fiable.",
     problemEn:
       "Food ordering needs a simple flow that works well on mobile while handling accounts and data reliably.",
     problemDe:
       "Essensbestellungen brauchen einen einfachen, mobil gut funktionierenden Ablauf mit zuverlässiger Konto- und Datenverwaltung.",
     approach:
-      "Implemented with Next.js, Better-Auth, Drizzle, and Turso/libSQL for a typed, pragmatic full-stack setup.",
+      "Implémentée avec Next.js, Better-Auth, Drizzle et Turso/libSQL pour une configuration full-stack typée et pragmatique.",
     approachEn:
       "Implemented with Next.js, Better-Auth, Drizzle, and Turso/libSQL for a typed, pragmatic full-stack setup.",
     approachDe:
       "Mit Next.js, Better-Auth, Drizzle und Turso/libSQL als pragmatisches, typisiertes Full-Stack-Setup umgesetzt.",
     impact:
-      "Demonstrates a practical full-stack ordering flow with authentication and edge data persistence.",
+      "Démontre un flux de commande full-stack pratique avec authentification et persistance de données edge.",
     impactEn:
       "Demonstrates a practical full-stack ordering flow with authentication and edge data persistence.",
     impactDe:
       "Zeigt einen praktischen Full-Stack-Bestellablauf mit Authentifizierung und Edge-Datenpersistenz.",
     contribution:
-      "Built the application flow, authentication integration, and data-backed ordering experience.",
+      "Construction du flux applicatif, intégration de l'authentification et expérience de commande connectée aux données.",
     contributionEn:
       "Built the application flow, authentication integration, and data-backed ordering experience.",
     contributionDe:
       "Umsetzung des App-Flows, Authentifizierungsintegration und datenbasierten Bestellerlebnisses.",
-    features: [
-      "User authentication",
-      "Product catalog and ordering flow",
-      "Edge database persistence",
-      "Mobile-friendly web interface",
-    ],
+    features: ["Authentification utilisateur", "Catalogue produit et parcours de commande", "Persistance de données edge", "Interface web mobile-friendly"],
     featuresEn: [
       "User authentication",
       "Product catalog and ordering flow",
@@ -548,45 +513,40 @@ const PROJECTS: Seed[] = [
     slug: "institut-tsimi-evouna",
     repo: null,
     title: "Tsimi Evouna",
-    tagline: "Bilingual institutional website with enrollment flow and transactional email.",
+    tagline: "Site institutionnel bilingue avec parcours d'inscription et email transactionnel.",
     taglineEn: "Bilingual institutional website with enrollment flow and transactional email.",
     taglineDe: "Zweisprachige Institutionswebsite mit Anmeldeablauf und Transaktions-E-Mails.",
     summary:
-      "An institutional website designed to present the school clearly and make enrollment inquiries easier online.",
+      "Site institutionnel conçu pour présenter clairement l'établissement et faciliter les demandes d'inscription en ligne.",
     summaryEn:
       "An institutional website designed to present the school clearly and make enrollment inquiries easier online.",
     summaryDe:
       "Eine Institutionswebsite, die die Schule klar präsentiert und Online-Anmeldeanfragen erleichtert.",
     problem:
-      "The institution needed a clear web presence to inform families and structure enrollment inquiries.",
+      "L'établissement avait besoin d'une présence web claire pour informer les familles et structurer les demandes d'inscription.",
     problemEn:
       "The institution needed a clear web presence to inform families and structure enrollment inquiries.",
     problemDe:
       "Die Einrichtung benötigte eine klare Webpräsenz, um Familien zu informieren und Anmeldeanfragen zu strukturieren.",
     approach:
-      "Built with TanStack Start, Supabase, and Resend to support bilingual content, forms, and transactional communication.",
+      "Construit avec TanStack Start, Supabase et Resend pour supporter le contenu bilingue, les formulaires et la communication transactionnelle.",
     approachEn:
       "Built with TanStack Start, Supabase, and Resend to support bilingual content, forms, and transactional communication.",
     approachDe:
       "Mit TanStack Start, Supabase und Resend umgesetzt, für zweisprachige Inhalte, Formulare und Transaktionskommunikation.",
     impact:
-      "Centralizes institutional information and makes the enrollment journey more accessible online.",
+      "Centralise l'information institutionnelle et rend le parcours d'inscription plus accessible en ligne.",
     impactEn:
       "Centralizes institutional information and makes the enrollment journey more accessible online.",
     impactDe:
       "Zentralisiert Institutionsinformationen und macht den Anmeldeprozess online zugänglicher.",
     contribution:
-      "Implemented the website structure, bilingual content flow, forms, and communication integration.",
+      "Implémentation de la structure du site, du flux de contenu bilingue, des formulaires et de l'intégration de communication.",
     contributionEn:
       "Implemented the website structure, bilingual content flow, forms, and communication integration.",
     contributionDe:
       "Umsetzung der Website-Struktur, des zweisprachigen Inhaltsflusses, der Formulare und Kommunikationsintegration.",
-    features: [
-      "Bilingual FR/EN content",
-      "Enrollment/contact flow",
-      "Transactional email integration",
-      "Institutional information architecture",
-    ],
+    features: ["Contenu bilingue FR/EN", "Parcours d'inscription/contact", "Intégration d'emails transactionnels", "Architecture d'information institutionnelle"],
     featuresEn: [
       "Bilingual FR/EN content",
       "Enrollment/contact flow",
@@ -615,45 +575,40 @@ const PROJECTS: Seed[] = [
     slug: "raylearn-blog",
     repo: null,
     title: "RayLearn Blog",
-    tagline: "Technical MDX blog focused on structured publishing and SEO.",
+    tagline: "Blog technique MDX axé sur la publication structurée et le SEO.",
     taglineEn: "Technical MDX blog focused on structured publishing and SEO.",
     taglineDe: "Technischer MDX-Blog mit Fokus auf strukturierte Veröffentlichung und SEO.",
     summary:
-      "A lightweight technical publishing space for structured articles with fast rendering and SEO-aware metadata.",
+      "Espace de publication technique léger pour des articles structurés, avec rendu rapide et métadonnées orientées SEO.",
     summaryEn:
       "A lightweight technical publishing space for structured articles with fast rendering and SEO-aware metadata.",
     summaryDe:
       "Ein leichtgewichtiges technisches Publishing-Format für strukturierte Artikel mit schnellem Rendering und SEO-Metadaten.",
     problem:
-      "Publishing technical content clearly requires a simple, maintainable setup with good search visibility.",
+      "Publier du contenu technique clairement nécessite une configuration simple, maintenable et bien visible dans les moteurs de recherche.",
     problemEn:
       "Publishing technical content clearly requires a simple, maintainable setup with good search visibility.",
     problemDe:
       "Technische Inhalte klar zu veröffentlichen erfordert ein einfaches, wartbares Setup mit guter Sichtbarkeit.",
     approach:
-      "Built with Next.js and MDX, using static/edge rendering and SEO-oriented content structure.",
+      "Construit avec Next.js et MDX, en utilisant un rendu statique/edge et une structure de contenu orientée SEO.",
     approachEn:
       "Built with Next.js and MDX, using static/edge rendering and SEO-oriented content structure.",
     approachDe:
       "Mit Next.js und MDX umgesetzt, mit statischem/Edge-Rendering und SEO-orientierter Inhaltsstruktur.",
     impact:
-      "Provides a maintainable channel for sharing technical knowledge and documenting product topics.",
+      "Fournit un canal maintenable pour partager des connaissances techniques et documenter des sujets produit.",
     impactEn:
       "Provides a maintainable channel for sharing technical knowledge and documenting product topics.",
     impactDe:
       "Bietet einen wartbaren Kanal zum Teilen von technischem Wissen und zur Dokumentation von Produktthemen.",
     contribution:
-      "Set up the content structure, MDX publishing flow, and SEO-oriented presentation.",
+      "Mise en place de la structure de contenu, du flux de publication MDX et de la présentation orientée SEO.",
     contributionEn:
       "Set up the content structure, MDX publishing flow, and SEO-oriented presentation.",
     contributionDe:
       "Aufbau der Inhaltsstruktur, des MDX-Publishing-Flows und der SEO-orientierten Darstellung.",
-    features: [
-      "MDX-based content publishing",
-      "SEO-oriented metadata",
-      "Fast static/edge rendering",
-      "Structured technical article layout",
-    ],
+    features: ["Publication de contenu basée sur MDX", "Métadonnées orientées SEO", "Rendu statique/edge rapide", "Mise en page structurée pour articles techniques"],
     featuresEn: [
       "MDX-based content publishing",
       "SEO-oriented metadata",
@@ -682,45 +637,40 @@ const PROJECTS: Seed[] = [
     slug: "ghostnet-suite",
     repo: "ghostnet-suite",
     title: "GhostNet Suite",
-    tagline: "Privacy and digital footprint exploration across multiple components and languages.",
+    tagline: "Exploration technique autour de la confidentialité et de l'empreinte numérique sur plusieurs composants et langages.",
     taglineEn: "Privacy and digital footprint exploration across multiple components and languages.",
     taglineDe: "Erkundung von Privatsphäre und digitalem Fußabdruck über mehrere Komponenten und Sprachen hinweg.",
     summary:
-      "A technical exploration project around privacy and digital footprint reduction, spanning multiple services and implementation languages.",
+      "Projet d'exploration technique autour de la confidentialité et de la réduction de l'empreinte numérique, couvrant plusieurs services et langages d'implémentation.",
     summaryEn:
       "A technical exploration project around privacy and digital footprint reduction, spanning multiple services and implementation languages.",
     summaryDe:
       "Ein technisches Erkundungsprojekt rund um Privatsphäre und Reduktion digitaler Fußabdrücke, über mehrere Services und Implementierungssprachen hinweg.",
     problem:
-      "Privacy tooling often spans multiple surfaces and technologies, making it a useful area for technical exploration and systems learning.",
+      "Les outils orientés confidentialité couvrent souvent plusieurs surfaces et technologies, ce qui en fait un terrain utile pour l'exploration technique et l'apprentissage système.",
     problemEn:
       "Privacy tooling often spans multiple surfaces and technologies, making it a useful area for technical exploration and systems learning.",
     problemDe:
       "Privatsphäre-Tooling umfasst oft mehrere Oberflächen und Technologien und ist dadurch ein nützliches Feld für technische Erkundung und Systemlernen.",
     approach:
-      "Explored a multi-component codebase with TypeScript, Rust, Python, and supporting scripts, using the repository as a learning and experimentation space.",
+      "Exploration d'une base de code multi-composants avec TypeScript, Rust, Python et scripts de support, utilisée comme espace d'apprentissage et d'expérimentation.",
     approachEn:
       "Explored a multi-component codebase with TypeScript, Rust, Python, and supporting scripts, using the repository as a learning and experimentation space.",
     approachDe:
       "Erkundung einer Multi-Komponenten-Codebasis mit TypeScript, Rust, Python und unterstützenden Skripten als Lern- und Experimentierfeld.",
     impact:
-      "Serves as a technical exploration reference for privacy-oriented systems work; it is not presented as a finished product.",
+      "Sert de référence d'exploration technique pour le travail système orienté confidentialité ; il n'est pas présenté comme un produit fini.",
     impactEn:
       "Serves as a technical exploration reference for privacy-oriented systems work; it is not presented as a finished product.",
     impactDe:
       "Dient als technische Referenz für privatsphäreorientierte Systemarbeit; es wird nicht als fertiges Produkt dargestellt.",
     contribution:
-      "Explored and documented the codebase as a technical learning project, focusing on structure, components, and privacy-oriented concepts.",
+      "Exploration et documentation de la base de code comme projet d'apprentissage technique, avec un focus sur la structure, les composants et les concepts de confidentialité.",
     contributionEn:
       "Explored and documented the codebase as a technical learning project, focusing on structure, components, and privacy-oriented concepts.",
     contributionDe:
       "Erkundung und Dokumentation der Codebasis als technisches Lernprojekt mit Fokus auf Struktur, Komponenten und privatsphäreorientierte Konzepte.",
-    features: [
-      "Multi-language codebase exploration (TypeScript, Rust, Python)",
-      "Privacy and digital footprint theme",
-      "Component-based repository structure",
-      "Technical experimentation and documentation",
-    ],
+    features: ["Exploration d'une base de code multi-langages (TypeScript, Rust, Python)", "Thème confidentialité et empreinte numérique", "Structure de dépôt basée sur des composants", "Expérimentation technique et documentation"],
     featuresEn: [
       "Multi-language codebase exploration (TypeScript, Rust, Python)",
       "Privacy and digital footprint theme",
