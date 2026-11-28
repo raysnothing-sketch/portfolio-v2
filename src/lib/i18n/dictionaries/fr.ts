@@ -1,176 +1,251 @@
-import type { CategoryKey } from "@/lib/types";
+import type { CategoryKey, ProjectGroup, ProjectStatus } from "@/lib/types";
 
-/**
- * Dictionnaire français — source de vérité du type `Dictionary`.
- * Les autres locales sont typées à partir de cet objet : une clé oubliée
- * casse le build, pas l'interface.
- */
+type StackLevel = "currently-learning" | "working-knowledge" | "project-experience";
+
 export const fr = {
   meta: {
-    title: "GaZaRa — Ingénierie logicielle & cybersécurité",
-    role: "Ingénieur logiciel & cybersécurité",
+    title: "GaZaRa — Développeur logiciel & ingénieur produit",
+    role: "Développeur logiciel & ingénieur produit",
     description:
-      "Portfolio de GaZaRa, spécialisé en ingénierie logicielle et cybersécurité. Projets Next.js/TypeScript, architectures edge, preuves techniques, démos interactives et documentation orientée impact.",
-    ogHeadline: ["Ingénierie logicielle", "& cybersécurité."],
-    ogStack: "Next.js · TypeScript · Sécurité · Edge · Three.js",
+      "Portfolio de GaZaRa, développeur logiciel et ingénieur produit. Je construis des produits numériques avec du code, l'IA et la curiosité, avec un objectif d'apprentissage futur en cybersécurité et génie logiciel sécurisé.",
+    ogHeadline: ["Développeur logiciel", "& ingénieur produit."],
+    ogStack: "Next.js · TypeScript · Produit · IA · Cybersécurité (apprentissage)",
   },
 
   nav: {
     aria: "Navigation principale",
     brand: "GaZaRa",
+    home: "Accueil",
+    about: "À propos",
     projects: "Projets",
-    system: "Méthode",
-    proof: "Preuves",
+    stack: "Stack technique",
+    engineering: "Ingénierie",
+    learning: "Parcours",
     contact: "Contact",
-    available: "Disponible pour stage/alternance",
     language: "Changer de langue",
   },
 
   hero: {
-    eyebrowLeft: "Software Engineering & Cybersecurity",
-    eyebrowRight: "Next.js · TypeScript · Edge · Sécurité",
-    titleLines: ["Je conçois des", "produits web fiables,", "sécurisés et mesurables."],
+    eyebrow: "SOFTWARE DEVELOPER & PRODUCT ENGINEER",
+    titleLines: ["Développeur logiciel", "& ingénieur produit."],
+    tagline: "Je construis des produits numériques avec du code, l'IA et la curiosité.",
     description:
-      "Étudiant et ingénieur produit orienté Software Engineering & Cybersecurity. Je construis des applications Next.js performantes, documente les choix techniques, et relie chaque projet à des preuves concrètes : code, démo, architecture et impact.",
-    primaryCta: "Voir les projets",
-    secondaryCta: "Explorer GitHub",
+      "Je transforme des idées en expériences numériques utiles, en combinant développement logiciel, réflexion produit et apprentissage continu.",
+    focusLabel: "Focus actuel",
+    focus:
+      "Génie logiciel, développement assisté par IA et construction de bases solides pour un futur en cybersécurité.",
+    primaryCta: "Explorer mon travail",
+    secondaryCta: "Me contacter",
     scroll: "Défiler",
-    proofStrip: [
-      "Projets synchronisés depuis GitHub",
-      "Études de cas techniques",
-      "Focus sécurité by design",
+  },
+
+  about: {
+    kicker: "01 — À propos",
+    title: "Construire avec curiosité, rigueur et sens du produit.",
+    intro:
+      "Je suis un développeur orienté produit, motivé par la création d'applications utiles et bien conçues. Mon approche combine apprentissage continu, expérimentation pratique et attention à la qualité.",
+    blocks: [
+      {
+        title: "Ce que je fais",
+        body:
+          "Je conçois et développe des produits numériques : applications web, outils interactifs et expériences orientées utilisateur. J'aime passer d'une idée à un produit fonctionnel.",
+      },
+      {
+        title: "Comment je travaille",
+        body:
+          "Je travaille de manière itérative : clarifier le besoin, construire une base simple, tester, puis améliorer. J'utilise les outils modernes, dont les workflows assistés par IA, pour apprendre plus vite tout en vérifiant le résultat.",
+      },
+      {
+        title: "Où je vais",
+        body:
+          "Mon objectif à long terme est de me spécialiser en cybersécurité et en génie logiciel sécurisé. Je construis aujourd'hui les fondations techniques et les habitudes d'ingénierie nécessaires à cette trajectoire.",
+      },
     ],
-    stats: {
-      repos: "Dépôts publics",
-      stars: "Étoiles",
-      languages: "Langages",
-      years: "Années de pratique",
-    },
   },
 
   projects: {
-    kicker: "01 — Projets & preuves",
-    title: "Des projets documentés, avec contexte, choix techniques et preuves.",
-    sync: "Sync GitHub · cache 1 h",
-    all: "Tous",
-    empty: "Aucun projet dans cette catégorie pour l’instant.",
+    kicker: "02 — Projets",
+    title: "Des projets réels, présentés avec contexte et honnêteté.",
+    intro:
+      "Chaque projet décrit le problème, les fonctionnalités principales, les technologies réellement utilisées, ma contribution et son statut actuel. Aucun projet inachevé n'est présenté comme terminé.",
+    groups: {
+      featured: "Projets phares",
+      other: "Autres projets",
+      exploration: "Explorations techniques",
+    } satisfies Record<ProjectGroup, string>,
+    statuses: {
+      live: "En ligne",
+      "in-progress": "En cours",
+      exploration: "Exploration technique",
+      archived: "Archivé",
+    } satisfies Record<ProjectStatus, string>,
+    empty: "Aucun projet dans cette section pour l'instant.",
     code: "Code",
-    view: "Démo / Live",
-    caseStudy: "Détails",
+    live: "Live",
+    details: "Détails du projet",
     close: "Fermer",
-    problem: "Problème",
-    approach: "Approche technique",
-    impact: "Impact / résultat",
-    proofs: "Preuves",
-    stack: "Stack",
-    featured: "Sélection",
-    starsUnit: "étoiles",
+    problem: "Problème résolu",
+    features: "Fonctionnalités principales",
+    contribution: "Ma contribution",
+    stack: "Technologies utilisées",
+    status: "Statut",
     updated: "Mis à jour",
     categories: {
       ai: "IA & automatisation",
-      security: "Cybersécurité",
-      education: "Éducation & sécurité",
-      commerce: "Plateformes & commerce",
+      security: "Sécurité",
+      education: "Éducation",
+      commerce: "Commerce & plateforme",
       institutional: "Institutionnel",
-      content: "Contenu & édition",
+      content: "Contenu",
       openSource: "Open source",
       product: "Produit",
     } satisfies Record<CategoryKey, string>,
   },
 
-  proof: {
-    kicker: "02 — Preuves & spécialisation",
-    title: "Software Engineering & Cybersecurity, avec une approche orientée preuves.",
+  stack: {
+    kicker: "03 — Stack technique",
+    title: "Technologies que j'utilise réellement, avec transparence.",
     intro:
-      "Je ne présente pas seulement des écrans : je montre comment un système est pensé, sécurisé, testé et livré. L’objectif est d’être lisible pour un recruteur technique comme pour un responsable de formation.",
-    pillars: [
+      "Je n'affiche que des technologies utilisées dans des projets ou étudiées activement. Chaque élément indique un niveau honnête : en cours d'apprentissage, connaissances pratiques ou expérience projet.",
+    levels: {
+      "currently-learning": "En cours d'apprentissage",
+      "working-knowledge": "Connaissances pratiques",
+      "project-experience": "Expérience projet",
+    } satisfies Record<StackLevel, string>,
+    categories: [
       {
-        title: "Ingénierie logicielle",
-        body:
-          "Architecture claire, typage strict, composants réutilisables, séparation des responsabilités et dette technique maîtrisée.",
-        evidence: ["Next.js App Router", "TypeScript strict", "Validation Zod", "Tests & CI"],
+        title: "Développement",
+        items: [
+          { name: "JavaScript", level: "project-experience" as StackLevel },
+          { name: "TypeScript", level: "project-experience" as StackLevel },
+          { name: "Python", level: "currently-learning" as StackLevel },
+        ],
       },
       {
-        title: "Cybersécurité appliquée",
-        body:
-          "Réduction de la surface d’attaque, validation des entrées, gestion saine des secrets, et principes de moindre privilège.",
-        evidence: ["OWASP mindset", "Validation serveur", "Headers & CSP", "Least privilege"],
+        title: "Frontend",
+        items: [
+          { name: "React", level: "project-experience" as StackLevel },
+          { name: "Next.js", level: "project-experience" as StackLevel },
+          { name: "Tailwind CSS", level: "project-experience" as StackLevel },
+        ],
       },
       {
-        title: "Livraison & communication",
-        body:
-          "Chaque projet est relié à des preuves : dépôt, démo, documentation, choix techniques et points d’amélioration.",
-        evidence: ["GitHub sync", "Case studies", "Démos interactives", "Documentation"],
+        title: "Backend & données",
+        items: [
+          { name: "Turso", level: "project-experience" as StackLevel },
+          { name: "SQLite", level: "working-knowledge" as StackLevel },
+          { name: "Supabase", level: "working-knowledge" as StackLevel },
+          { name: "Drizzle", level: "project-experience" as StackLevel },
+        ],
+      },
+      {
+        title: "Outils & workflow",
+        items: [
+          { name: "Git", level: "project-experience" as StackLevel },
+          { name: "GitHub", level: "project-experience" as StackLevel },
+          { name: "Vercel", level: "project-experience" as StackLevel },
+          { name: "Cloudflare", level: "working-knowledge" as StackLevel },
+        ],
       },
     ],
-    githubTitle: "Signal GitHub réel",
-    githubBody:
-      "Les dépôts publics, langages, étoiles et dates de mise à jour sont synchronisés automatiquement pour refléter l’activité réelle.",
-    demoTitle: "Démo interactive",
-    demoBody:
-      "Un mini audit côté client illustre la démarche sécurité : vérifier, expliquer, puis proposer une action concrète.",
-    demoChecks: [
-      { id: "https", label: "HTTPS actif", detail: "Le transport est chiffré." },
-      { id: "headers", label: "Headers de sécurité", detail: "CSP, X-Content-Type-Options, frame protection." },
-      { id: "validation", label: "Validation des entrées", detail: "Zod côté serveur avant toute mutation." },
-      { id: "secrets", label: "Secrets protégés", detail: "Aucun secret exposé côté client." },
-    ],
-    demoButton: "Lancer l’audit",
-    demoRunning: "Audit en cours…",
-    demoResult: "Résultat",
-    demoScore: "Score de posture",
   },
 
-  system: {
-    kicker: "03 — Méthode",
-    title: "Une méthode de travail lisible et reproductible.",
+  engineering: {
+    kicker: "04 — Ingénierie",
+    title: "Des principes pratiques pour construire des produits fiables.",
     intro:
-      "Je privilégie des systèmes simples à expliquer, à maintenir et à sécuriser. Chaque décision doit pouvoir être justifiée techniquement.",
+      "J'applique des principes d'ingénierie réalistes, adaptés au contexte de chaque projet. L'objectif est d'écrire du code clair, maintenable et responsable.",
     principles: [
       {
-        title: "Architecture lisible",
+        title: "Architecture claire",
         body:
-          "App Router, Server Components par défaut, Server Actions pour les mutations. La logique métier vit dans /lib, jamais dans les composants.",
-        tags: ["RSC", "Server Actions", "Feature-driven"],
+          "Organiser le code pour qu'il soit lisible et évolutif : séparation des responsabilités, composants réutilisables et structure compréhensible.",
       },
       {
-        title: "Performance mesurée",
+        title: "Maintenabilité",
         body:
-          "Budgets de bundle, rendu 3D coupé hors viewport, images optimisées, cache par profil. On mesure avant d’optimiser, jamais l’inverse.",
-        tags: ["Core Web Vitals", "ISR", "Lazy 3D"],
+          "Privilégier des noms explicites, des patterns simples et une documentation utile quand elle aide réellement à reprendre le projet plus tard.",
       },
       {
-        title: "Sécurité par défaut",
+        title: "Performance",
         body:
-          "Validation Zod à chaque frontière, secrets hors du client, données dérivées côté serveur. Un formulaire n’est jamais une source de vérité.",
-        tags: ["Zod", "Least privilege", "Secure defaults"],
+          "Faire attention au chargement, au poids des assets et au rendu, en optimisant les points qui ont un impact réel sur l'expérience utilisateur.",
+      },
+      {
+        title: "Développement assisté par IA",
+        body:
+          "Utiliser l'IA comme outil d'exploration et de productivité, tout en vérifiant, comprenant et validant le résultat avant de l'intégrer.",
+      },
+      {
+        title: "Développement responsable",
+        body:
+          "Prendre en compte la sécurité de base, la protection des données, l'accessibilité et l'honnêteté sur ce qui est effectivement implémenté.",
       },
     ],
-    treeCaption: "arborescence — structure réelle du projet",
-    tree: `portfolio-v2
-├─ src/app/[locale]/   RSC · metadata · i18n
-├─ src/lib/github.ts   synchronisation GitHub (cache 1 h)
-├─ src/lib/projects.ts fusion GitHub ↔ Turso + preuves
-├─ src/lib/i18n/       dictionnaires DE · EN · FR
-├─ src/components/     UI accessible · Motion · Three.js
-└─ src/lib/db/         Turso libSQL · Drizzle ORM`,
+  },
+
+  learning: {
+    kicker: "05 — Parcours d'apprentissage",
+    eyebrow: "BEYOND DEVELOPMENT — MY LEARNING JOURNEY",
+    title: "Une progression cohérente, construite étape par étape.",
+    intro:
+      "Mon parcours est volontairement progressif : créer des produits réels aujourd'hui, renforcer les bases d'ingénierie, puis évoluer vers la cybersécurité comme spécialisation future.",
+    phases: [
+      {
+        label: "Aujourd'hui",
+        title: "Développeur logiciel & ingénieur produit",
+        body: "Je construis des applications, des plateformes et des produits numériques.",
+      },
+      {
+        label: "En développement",
+        title: "Fondations en génie logiciel",
+        body: "Python, Git, Linux, réseaux, architecture logicielle et bonnes pratiques.",
+      },
+      {
+        label: "Ambition future",
+        title: "Ingénieur cybersécurité",
+        body: "Défense informatique, pentesting, forensique et sécurité des systèmes.",
+      },
+    ],
+    stagesTitle: "Feuille de route d'apprentissage actuelle",
+    stages: [
+      {
+        title: "Fondations de la programmation",
+        body: "Python, algorithmes, structures de données, Git et génie logiciel.",
+      },
+      {
+        title: "Systèmes & infrastructure",
+        body: "Linux, ligne de commande, systèmes d'exploitation, réseaux et infrastructure.",
+      },
+      {
+        title: "Fondations cybersécurité",
+        body:
+          "Sécurité réseau, durcissement système, authentification, vulnérabilités courantes et sécurité défensive.",
+      },
+      {
+        title: "Spécialisation future",
+        body:
+          "Forensique numérique, tests d'intrusion, ingénierie sécurité et réponse aux incidents.",
+      },
+    ],
+    note: "Feuille de route d'apprentissage — en progression, pas encore une expertise professionnelle.",
   },
 
   contact: {
-    kicker: "04 — Contact",
-    title: "Parlons d’un projet, d’un stage ou d’une alternance.",
+    kicker: "06 — Contact",
+    title: "Construisons quelque chose d'utile.",
     body:
-      "Je suis à l’aise pour échanger avec un recruteur technique comme avec un responsable de formation. Je peux présenter les choix d’architecture, la démarche sécurité et les résultats mesurables.",
+      "Je suis ouvert aux échanges autour de projets, de stages, d'opportunités d'apprentissage et de collaboration. N'hésitez pas à me contacter.",
+    emailLabel: "Email",
     copied: "Adresse copiée",
-    copyHint: "Copier l’adresse",
-    github: "Voir mon GitHub",
-    location: "Europe · Remote / hybride",
+    copyHint: "Copier l'adresse",
+    github: "Voir GitHub",
+    location: "Allemagne / Remote",
   },
 
   footer: {
     brand: "GaZaRa — Portfolio / 2026",
-    builtWith: "Next.js 16 · Turso · Three.js · Motion · Accessibilité",
-    views: "vues",
+    builtWith: "Next.js 16 · TypeScript · Tailwind · Turso",
     top: "Haut",
   },
 
@@ -183,101 +258,18 @@ export const fr = {
   a11y: {
     skip: "Aller au contenu",
   },
-} as const satisfies DictionaryShape;
-
-/** Forme attendue : des chaînes partout, les tableaux restent lisibles. */
-type DictionaryShape = {
-  meta: {
-    title: string;
-    role: string;
-    description: string;
-    ogHeadline: readonly string[];
-    ogStack: string;
-  };
-  nav: {
-    aria: string;
-    brand: string;
-    projects: string;
-    system: string;
-    proof: string;
-    contact: string;
-    available: string;
-    language: string;
-  };
-  hero: {
-    eyebrowLeft: string;
-    eyebrowRight: string;
-    titleLines: readonly string[];
-    description: string;
-    primaryCta: string;
-    secondaryCta: string;
-    scroll: string;
-    proofStrip: readonly string[];
-    stats: { repos: string; stars: string; languages: string; years: string };
-  };
-  projects: {
-    kicker: string;
-    title: string;
-    sync: string;
-    all: string;
-    empty: string;
-    code: string;
-    view: string;
-    caseStudy: string;
-    close: string;
-    problem: string;
-    approach: string;
-    impact: string;
-    proofs: string;
-    stack: string;
-    featured: string;
-    starsUnit: string;
-    updated: string;
-    categories: Record<CategoryKey, string>;
-  };
-  proof: {
-    kicker: string;
-    title: string;
-    intro: string;
-    pillars: readonly {
-      title: string;
-      body: string;
-      evidence: readonly string[];
-    }[];
-    githubTitle: string;
-    githubBody: string;
-    demoTitle: string;
-    demoBody: string;
-    demoChecks: readonly { id: string; label: string; detail: string }[];
-    demoButton: string;
-    demoRunning: string;
-    demoResult: string;
-    demoScore: string;
-  };
-  system: {
-    kicker: string;
-    title: string;
-    intro: string;
-    principles: readonly {
-      title: string;
-      body: string;
-      tags: readonly string[];
-    }[];
-    treeCaption: string;
-    tree: string;
-  };
-  contact: {
-    kicker: string;
-    title: string;
-    body: string;
-    copied: string;
-    copyHint: string;
-    github: string;
-    location: string;
-  };
-  footer: { brand: string; builtWith: string; views: string; top: string };
-  languages: Record<"de" | "en" | "fr", string>;
-  a11y: { skip: string };
 };
 
-export type Dictionary = DictionaryShape;
+type Widen<T> = T extends string
+  ? string
+  : T extends number
+    ? number
+    : T extends boolean
+      ? boolean
+      : T extends readonly (infer U)[]
+        ? readonly Widen<U>[]
+        : T extends object
+          ? { readonly [K in keyof T]: Widen<T[K]> }
+          : T;
+
+export type Dictionary = Widen<typeof fr>;

@@ -1,5 +1,4 @@
 import { GithubMark } from "@/components/icons";
-import { ViewCounter } from "@/components/view-counter";
 import type { Dictionary } from "@/lib/i18n";
 
 export function SiteFooter({ dict }: { dict: Dictionary }) {
@@ -10,9 +9,7 @@ export function SiteFooter({ dict }: { dict: Dictionary }) {
           <p className="font-mono text-[0.65rem] tracking-[0.22em] text-mute/70 uppercase">
             {dict.footer.brand}
           </p>
-          <p className="text-xs text-mute/60">
-            {dict.footer.builtWith} — <ViewCounter label={dict.footer.views} />
-          </p>
+          <p className="text-xs text-mute/60">{dict.footer.builtWith}</p>
         </div>
 
         <div className="flex items-center gap-5">
@@ -26,10 +23,10 @@ export function SiteFooter({ dict }: { dict: Dictionary }) {
             @raysnothing-sketch
           </a>
           <a
-            href="#accueil"
-            className="font-mono text-[0.65rem] tracking-[0.18em] text-mute/70 uppercase transition-colors hover:text-cyan"
+            href="#home"
+            className="font-mono text-[0.65rem] tracking-[0.18em] text-mute uppercase transition-colors hover:text-chalk"
           >
-            {dict.footer.top} ↑
+            ↑ {dict.footer.top}
           </a>
         </div>
       </div>

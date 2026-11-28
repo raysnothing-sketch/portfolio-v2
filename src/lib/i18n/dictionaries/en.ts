@@ -2,170 +2,248 @@ import type { Dictionary } from "@/lib/i18n/dictionaries/fr";
 
 export const en: Dictionary = {
   meta: {
-    title: "GaZaRa — Software Engineering & Cybersecurity",
-    role: "Software Engineer & Cybersecurity",
+    title: "GaZaRa — Software Developer & Product Engineer",
+    role: "Software Developer & Product Engineer",
     description:
-      "Portfolio of GaZaRa, focused on software engineering and cybersecurity. Next.js/TypeScript projects, edge architectures, technical evidence, interactive demos, and impact-oriented documentation.",
-    ogHeadline: ["Software engineering", "& cybersecurity."],
-    ogStack: "Next.js · TypeScript · Security · Edge · Three.js",
+      "Portfolio of GaZaRa, a software developer and product engineer. I build digital products with code, AI, and curiosity, with a future learning focus on cybersecurity and secure software engineering.",
+    ogHeadline: ["Software Developer", "& Product Engineer."],
+    ogStack: "Next.js · TypeScript · Product · AI · Cybersecurity (learning)",
   },
 
   nav: {
     aria: "Main navigation",
     brand: "GaZaRa",
+    home: "Home",
+    about: "About",
     projects: "Projects",
-    system: "Method",
-    proof: "Evidence",
+    stack: "Tech Stack",
+    engineering: "Engineering",
+    learning: "Learning Path",
     contact: "Contact",
-    available: "Open to internships/apprenticeships",
     language: "Change language",
   },
 
   hero: {
-    eyebrowLeft: "Software Engineering & Cybersecurity",
-    eyebrowRight: "Next.js · TypeScript · Edge · Security",
-    titleLines: ["I build", "reliable, secure,", "measurable web products."],
+    eyebrow: "SOFTWARE DEVELOPER & PRODUCT ENGINEER",
+    titleLines: ["Software Developer", "& Product Engineer."],
+    tagline: "Building digital products with code, AI and curiosity.",
     description:
-      "Student and product-minded engineer focused on Software Engineering & Cybersecurity. I build performant Next.js applications, document technical decisions, and back every project with concrete evidence: code, demos, architecture, and impact.",
-    primaryCta: "View projects",
-    secondaryCta: "Explore GitHub",
+      "I turn ideas into useful digital experiences by combining software development, product thinking, and continuous learning.",
+    focusLabel: "Current focus",
+    focus:
+      "Software engineering, AI-assisted development, and building strong foundations for a future in cybersecurity.",
+    primaryCta: "Explore my work",
+    secondaryCta: "Get in touch",
     scroll: "Scroll",
-    proofStrip: [
-      "Projects synced from GitHub",
-      "Technical case studies",
-      "Security-by-design mindset",
+  },
+
+  about: {
+    kicker: "01 — About",
+    title: "Building with curiosity, care, and product thinking.",
+    intro:
+      "I'm a product-minded developer motivated by creating useful, well-crafted applications. My approach combines continuous learning, practical experimentation, and attention to quality.",
+    blocks: [
+      {
+        title: "What I do",
+        body:
+          "I design and build digital products: web applications, interactive tools, and user-focused experiences. I enjoy taking an idea from concept to a working product.",
+      },
+      {
+        title: "How I work",
+        body:
+          "I work iteratively: clarify the need, build a simple foundation, test, then improve. I use modern tools, including AI-assisted workflows, to learn faster while still reviewing and validating the result.",
+      },
+      {
+        title: "Where I'm going",
+        body:
+          "My long-term goal is to specialize in cybersecurity and secure software engineering. I'm building the technical foundations and engineering habits needed for that path today.",
+      },
     ],
-    stats: {
-      repos: "Public repos",
-      stars: "Stars",
-      languages: "Languages",
-      years: "Years of practice",
-    },
   },
 
   projects: {
-    kicker: "01 — Projects & evidence",
-    title: "Documented projects with context, technical choices, and proof.",
-    sync: "GitHub sync · 1h cache",
-    all: "All",
-    empty: "No projects in this category yet.",
+    kicker: "02 — Projects",
+    title: "Real projects, presented with context and honesty.",
+    intro:
+      "Each project explains the problem, main features, technologies actually used, my contribution, and its current status. Unfinished work is never presented as completed.",
+    groups: {
+      featured: "Featured Projects",
+      other: "Other Projects",
+      exploration: "Technical Explorations",
+    },
+    statuses: {
+      live: "Live",
+      "in-progress": "In Progress",
+      exploration: "Technical Exploration",
+      archived: "Archived",
+    },
+    empty: "No projects in this section yet.",
     code: "Code",
-    view: "Demo / Live",
-    caseStudy: "Details",
+    live: "Live",
+    details: "Project details",
     close: "Close",
-    problem: "Problem",
-    approach: "Technical approach",
-    impact: "Impact / outcome",
-    proofs: "Evidence",
-    stack: "Stack",
-    featured: "Featured",
-    starsUnit: "stars",
+    problem: "Problem solved",
+    features: "Main features",
+    contribution: "My contribution",
+    stack: "Technologies used",
+    status: "Status",
     updated: "Updated",
     categories: {
-      ai: "AI & automation",
-      security: "Cybersecurity",
-      education: "Education & security",
-      commerce: "Platforms & commerce",
+      ai: "AI & Automation",
+      security: "Security",
+      education: "Education",
+      commerce: "Commerce & Platform",
       institutional: "Institutional",
-      content: "Content & publishing",
-      openSource: "Open source",
+      content: "Content",
+      openSource: "Open Source",
       product: "Product",
     },
   },
 
-  proof: {
-    kicker: "02 — Evidence & specialization",
-    title: "Software Engineering & Cybersecurity, with an evidence-first approach.",
+  stack: {
+    kicker: "03 — Tech Stack",
+    title: "Technologies I actually use, with transparency.",
     intro:
-      "I don't just show screens: I show how a system is designed, secured, tested, and delivered. The goal is to be clear for both technical recruiters and admissions reviewers.",
-    pillars: [
+      "I only list technologies I use in projects or actively study. Each item includes an honest level: currently learning, working knowledge, or project experience.",
+    levels: {
+      "currently-learning": "Currently Learning",
+      "working-knowledge": "Working Knowledge",
+      "project-experience": "Project Experience",
+    },
+    categories: [
       {
-        title: "Software engineering",
-        body:
-          "Clear architecture, strict typing, reusable components, separation of concerns, and controlled technical debt.",
-        evidence: ["Next.js App Router", "Strict TypeScript", "Zod validation", "Tests & CI"],
+        title: "Development",
+        items: [
+          { name: "JavaScript", level: "project-experience" },
+          { name: "TypeScript", level: "project-experience" },
+          { name: "Python", level: "currently-learning" },
+        ],
       },
       {
-        title: "Applied cybersecurity",
-        body:
-          "Reduced attack surface, input validation, safe secret handling, and least-privilege principles.",
-        evidence: ["OWASP mindset", "Server-side validation", "Headers & CSP", "Least privilege"],
+        title: "Frontend",
+        items: [
+          { name: "React", level: "project-experience" },
+          { name: "Next.js", level: "project-experience" },
+          { name: "Tailwind CSS", level: "project-experience" },
+        ],
       },
       {
-        title: "Delivery & communication",
-        body:
-          "Every project is backed by evidence: repository, demo, documentation, technical decisions, and improvement areas.",
-        evidence: ["GitHub sync", "Case studies", "Interactive demos", "Documentation"],
+        title: "Backend & Data",
+        items: [
+          { name: "Turso", level: "project-experience" },
+          { name: "SQLite", level: "working-knowledge" },
+          { name: "Supabase", level: "working-knowledge" },
+          { name: "Drizzle", level: "project-experience" },
+        ],
+      },
+      {
+        title: "Tools & Workflow",
+        items: [
+          { name: "Git", level: "project-experience" },
+          { name: "GitHub", level: "project-experience" },
+          { name: "Vercel", level: "project-experience" },
+          { name: "Cloudflare", level: "working-knowledge" },
+        ],
       },
     ],
-    githubTitle: "Real GitHub signal",
-    githubBody:
-      "Public repositories, languages, stars, and update dates are synced automatically to reflect real activity.",
-    demoTitle: "Interactive demo",
-    demoBody:
-      "A small client-side audit illustrates the security mindset: check, explain, then propose a concrete action.",
-    demoChecks: [
-      { id: "https", label: "HTTPS active", detail: "Transport is encrypted." },
-      { id: "headers", label: "Security headers", detail: "CSP, X-Content-Type-Options, frame protection." },
-      { id: "validation", label: "Input validation", detail: "Zod on the server before any mutation." },
-      { id: "secrets", label: "Secrets protected", detail: "No secrets exposed to the client." },
-    ],
-    demoButton: "Run audit",
-    demoRunning: "Running audit…",
-    demoResult: "Result",
-    demoScore: "Posture score",
   },
 
-  system: {
-    kicker: "03 — Method",
-    title: "A readable, repeatable way of working.",
+  engineering: {
+    kicker: "04 — Engineering",
+    title: "Practical principles for building reliable products.",
     intro:
-      "I favor systems that are simple to explain, maintain, and secure. Every decision should be technically justifiable.",
+      "I apply realistic engineering principles adapted to each project's context. The goal is clear, maintainable, and responsible code.",
     principles: [
       {
-        title: "Readable architecture",
+        title: "Clean Architecture",
         body:
-          "App Router, Server Components by default, Server Actions for mutations. Business logic lives in /lib, never in components.",
-        tags: ["RSC", "Server Actions", "Feature-driven"],
+          "Organize code so it stays readable and adaptable: clear responsibilities, reusable components, and an understandable structure.",
       },
       {
-        title: "Measured performance",
+        title: "Maintainability",
         body:
-          "Bundle budgets, 3D rendering paused off-screen, optimized images, per-profile caching. Measure first, optimize second.",
-        tags: ["Core Web Vitals", "ISR", "Lazy 3D"],
+          "Prefer explicit names, simple patterns, and useful documentation when it genuinely helps future work on the project.",
       },
       {
-        title: "Secure by default",
+        title: "Performance",
         body:
-          "Zod validation at every boundary, secrets kept off the client, data derived on the server. A form is never a source of truth.",
-        tags: ["Zod", "Least privilege", "Secure defaults"],
+          "Pay attention to loading, asset weight, and rendering, optimizing where it has a real impact on the user experience.",
+      },
+      {
+        title: "AI-Assisted Development",
+        body:
+          "Use AI as a tool for exploration and productivity, while reviewing, understanding, and validating the result before integrating it.",
+      },
+      {
+        title: "Responsible Development",
+        body:
+          "Consider baseline security, data protection, accessibility, and honesty about what is actually implemented.",
       },
     ],
-    treeCaption: "file tree — real project structure",
-    tree: `portfolio-v2
-├─ src/app/[locale]/   RSC · metadata · i18n
-├─ src/lib/github.ts   GitHub sync (1h cache)
-├─ src/lib/projects.ts GitHub ↔ Turso merge + evidence
-├─ src/lib/i18n/       DE · EN · FR dictionaries
-├─ src/components/     accessible UI · Motion · Three.js
-└─ src/lib/db/         Turso libSQL · Drizzle ORM`,
+  },
+
+  learning: {
+    kicker: "05 — Learning Path",
+    eyebrow: "BEYOND DEVELOPMENT — MY LEARNING JOURNEY",
+    title: "A coherent progression, built step by step.",
+    intro:
+      "My path is intentionally progressive: build real products today, strengthen engineering foundations, and grow toward cybersecurity as a future specialization.",
+    phases: [
+      {
+        label: "Today",
+        title: "Software Developer & Product Engineer",
+        body: "I build applications, platforms, and digital products.",
+      },
+      {
+        label: "In development",
+        title: "Software Engineering Foundations",
+        body: "Python, Git, Linux, networking, software architecture, and best practices.",
+      },
+      {
+        label: "Future ambition",
+        title: "Cybersecurity Engineer",
+        body: "Cyber defense, pentesting, forensics, and systems security.",
+      },
+    ],
+    stagesTitle: "Current learning roadmap",
+    stages: [
+      {
+        title: "Programming Foundations",
+        body: "Python, algorithms, data structures, Git, and software engineering.",
+      },
+      {
+        title: "Systems & Infrastructure",
+        body: "Linux, command line, operating systems, networking, and infrastructure.",
+      },
+      {
+        title: "Cybersecurity Foundations",
+        body:
+          "Network security, system hardening, authentication, common vulnerabilities, and defensive security.",
+      },
+      {
+        title: "Future Specialization",
+        body:
+          "Digital forensics, penetration testing, security engineering, and incident response.",
+      },
+    ],
+    note: "Learning roadmap — in progress, not yet professional expertise.",
   },
 
   contact: {
-    kicker: "04 — Contact",
-    title: "Let's talk about a project, internship, or apprenticeship.",
+    kicker: "06 — Contact",
+    title: "Let's build something useful.",
     body:
-      "I'm comfortable speaking with both technical recruiters and admissions reviewers. I can walk through architecture choices, security approach, and measurable outcomes.",
-    copied: "Email copied",
-    copyHint: "Copy email",
-    github: "View my GitHub",
-    location: "Europe · Remote / hybrid",
+      "I'm open to conversations about projects, internships, learning opportunities, and collaboration. Feel free to reach out.",
+    emailLabel: "Email",
+    copied: "Address copied",
+    copyHint: "Copy address",
+    github: "View GitHub",
+    location: "Germany / Remote",
   },
 
   footer: {
     brand: "GaZaRa — Portfolio / 2026",
-    builtWith: "Next.js 16 · Turso · Three.js · Motion · Accessibility",
-    views: "views",
+    builtWith: "Next.js 16 · TypeScript · Tailwind · Turso",
     top: "Top",
   },
 

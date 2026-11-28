@@ -5,9 +5,16 @@ import { db } from "@/lib/db";
 import { projects as projectsTable, type ProjectRow } from "@/lib/db/schema";
 import { getGithubRepos, type GithubRepo } from "@/lib/github";
 import type { Locale } from "@/lib/i18n/config";
-import type { Accent, CategoryKey, ProfileStats, Project, ProjectProof } from "@/lib/types";
+import type {
+  Accent,
+  CategoryKey,
+  Project,
+  ProjectGroup,
+  ProjectProof,
+  ProjectStatus,
+} from "@/lib/types";
 
-const ACCENTS: Accent[] = ["violet", "cyan", "lime"];
+const ACCENTS: Accent[] = ["violet", "cyan", "lime", "gold"];
 
 const CATEGORY_KEYS: CategoryKey[] = [
   "ai",
@@ -19,6 +26,9 @@ const CATEGORY_KEYS: CategoryKey[] = [
   "openSource",
   "product",
 ];
+
+const PROJECT_GROUPS: ProjectGroup[] = ["featured", "other", "exploration"];
+const PROJECT_STATUSES: ProjectStatus[] = ["live", "in-progress", "exploration", "archived"];
 
 const ACRONYMS = new Set([
   "ai",
@@ -64,11 +74,33 @@ function parseStack(value: string): string[] {
 }
 
 function normalizeAccent(value: string | null | undefined, fallback: Accent): Accent {
-  return value === "violet" || value === "cyan" || value === "lime" ? value : fallback;
+  return value === "violet" || value === "cyan" || value === "lime" || value === "gold"
+    ? value
+    : fallback;
 }
 
 function normalizeCategory(value: string | null | undefined): CategoryKey {
   return CATEGORY_KEYS.includes(value as CategoryKey) ? (value as CategoryKey) : "product";
+}
+
+function normalizeGroup(value: string | null | undefined, featured: boolean): ProjectGroup {
+  if (PROJECT_GROUPS.includes(value as ProjectGroup)) return value as ProjectGroup;
+  return featured ? "featured" : "other";
+}
+
+function normalizeStatus(value: string | null | undefined): ProjectStatus {
+  return PROJECT_STATUSES.includes(value as ProjectStatus) ? (value as ProjectStatus) : "live";
+}
+
+function parseStringList(value: string | null | undefined): string[] {
+  if (!value) return [];
+  try {
+    const parsed: unknown = JSON.parse(value);
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter((item): item is string => typeof item === "string").slice(0, 8);
+  } catch {
+    return [];
+  }
 }
 
 function pickLocalized(
@@ -78,9 +110,24 @@ function pickLocalized(
   de: string | null | undefined,
   fallback = "",
 ): string {
-  if (locale === "de" && de) return de;
-  if (locale === "en" && en) return en;
-  return fr ?? fallback;
+  const enValue = en ?? fr ?? fallback;
+  const deValue = de ?? en ?? fr ?? fallback;
+  if (locale === "de") return deValue;
+  if (locale === "fr") return fr ?? en ?? fallback;
+  return enValue;
+}
+
+function pickLocalizedList(
+  locale: Locale,
+  fr: string | null | undefined,
+  en: string | null | undefined,
+  de: string | null | undefined,
+): string[] {
+  const enValue = en ?? fr;
+  const deValue = de ?? en ?? fr;
+  if (locale === "de") return parseStringList(deValue);
+  if (locale === "fr") return parseStringList(fr ?? enValue);
+  return parseStringList(enValue);
 }
 
 function pickTagline(row: ProjectRow | undefined, locale: Locale, fallback: string | null): string {
@@ -180,6 +227,7 @@ export async function getProjects(locale: Locale): Promise<Project[]> {
     const repoUrl = row?.repoUrl ?? repo.htmlUrl;
     const tagline = pickTagline(row, locale, repo.description);
 
+    const featured = row?.featured ?? false;
     return [
       {
         order: row?.sortOrder ?? 100 + index,
@@ -191,12 +239,17 @@ export async function getProjects(locale: Locale): Promise<Project[]> {
           problem: pickLocalized(locale, row?.problem, row?.problemEn, row?.problemDe) || null,
           approach: pickLocalized(locale, row?.approach, row?.approachEn, row?.approachDe) || null,
           impact: pickLocalized(locale, row?.impact, row?.impactEn, row?.impactDe) || null,
+          contribution:
+            pickLocalized(locale, row?.contribution, row?.contributionEn, row?.contributionDe) || null,
+          features: pickLocalizedList(locale, row?.features, row?.featuresEn, row?.featuresDe),
+          status: normalizeStatus(row?.status),
+          group: normalizeGroup(row?.projectGroup, featured),
           category: normalizeCategory(row?.category ?? "openSource"),
           stack: row ? parseStack(row.stack) : derivedStack,
           liveUrl,
           repoUrl,
           accent: normalizeAccent(row?.accent, ACCENTS[index % ACCENTS.length]),
-          featured: row?.featured ?? false,
+          featured,
           year: row?.year ?? yearOf(repo.createdAt),
           stars: repo.stars,
           language: repo.language,
@@ -224,6 +277,11 @@ export async function getProjects(locale: Locale): Promise<Project[]> {
           problem: pickLocalized(locale, row.problem, row.problemEn, row.problemDe) || null,
           approach: pickLocalized(locale, row.approach, row.approachEn, row.approachDe) || null,
           impact: pickLocalized(locale, row.impact, row.impactEn, row.impactDe) || null,
+          contribution:
+            pickLocalized(locale, row.contribution, row.contributionEn, row.contributionDe) || null,
+          features: pickLocalizedList(locale, row.features, row.featuresEn, row.featuresDe),
+          status: normalizeStatus(row.status),
+          group: normalizeGroup(row.projectGroup, row.featured),
           category: normalizeCategory(row.category),
           stack: parseStack(row.stack),
           liveUrl: row.liveUrl,
@@ -253,24 +311,4 @@ export async function getProjects(locale: Locale): Promise<Project[]> {
     .map((entry) => entry.project);
 }
 
-export async function getStats(): Promise<ProfileStats> {
-  "use cache";
-  cacheLife("hours");
-  cacheTag("projects");
 
-  const repos = await getGithubRepos();
-  const languages = new Set(repos.map((repo) => repo.language).filter(Boolean));
-  const dates = repos
-    .map((repo) => Date.parse(repo.createdAt))
-    .filter((value) => !Number.isNaN(value));
-  const firstYear = dates.length
-    ? new Date(Math.min(...dates)).getFullYear()
-    : new Date().getFullYear();
-
-  return {
-    repos: repos.length,
-    stars: repos.reduce((total, repo) => total + repo.stars, 0),
-    languages: languages.size,
-    years: Math.max(1, new Date().getFullYear() - firstYear),
-  };
-}

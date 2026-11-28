@@ -7,8 +7,8 @@ export const locales = ["de", "en", "fr"] as const;
 
 export type Locale = (typeof locales)[number];
 
-/** Repli quand ni le cookie ni `Accept-Language` ne donnent d'indice. */
-export const defaultLocale: Locale = "de";
+/** English is the default language. */
+export const defaultLocale: Locale = "en";
 
 export const localeLabels: Record<Locale, string> = {
   de: "Deutsch",

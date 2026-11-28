@@ -1,9 +1,5 @@
-export type Accent = "violet" | "cyan" | "lime";
+export type Accent = "violet" | "cyan" | "lime" | "gold";
 
-/**
- * Clés de catégorie stockées en base (colonne `category`).
- * Le libellé affiché vient du dictionnaire de la locale courante.
- */
 export type CategoryKey =
   | "ai"
   | "security"
@@ -13,6 +9,9 @@ export type CategoryKey =
   | "content"
   | "openSource"
   | "product";
+
+export type ProjectGroup = "featured" | "other" | "exploration";
+export type ProjectStatus = "live" | "in-progress" | "exploration" | "archived";
 
 export type ProjectProof = {
   label: string;
@@ -28,6 +27,10 @@ export type Project = {
   problem: string | null;
   approach: string | null;
   impact: string | null;
+  contribution: string | null;
+  features: string[];
+  status: ProjectStatus;
+  group: ProjectGroup;
   category: CategoryKey;
   stack: string[];
   liveUrl: string | null;
@@ -43,9 +46,4 @@ export type Project = {
   proofs: ProjectProof[];
 };
 
-export type ProfileStats = {
-  repos: number;
-  stars: number;
-  languages: number;
-  years: number;
-};
+

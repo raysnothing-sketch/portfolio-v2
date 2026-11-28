@@ -21,10 +21,12 @@ export function SiteNav({ dict, locale }: { dict: Dictionary; locale: Locale }) 
   });
 
   const links = [
-    { href: "#projets", label: dict.nav.projects, index: "01" },
-    { href: "#preuves", label: dict.nav.proof, index: "02" },
-    { href: "#systeme", label: dict.nav.system, index: "03" },
-    { href: "#contact", label: dict.nav.contact, index: "04" },
+    { href: "#about", label: dict.nav.about, index: "01" },
+    { href: "#projects", label: dict.nav.projects, index: "02" },
+    { href: "#stack", label: dict.nav.stack, index: "03" },
+    { href: "#engineering", label: dict.nav.engineering, index: "04" },
+    { href: "#learning", label: dict.nav.learning, index: "05" },
+    { href: "#contact", label: dict.nav.contact, index: "06" },
   ];
 
   return (
@@ -48,7 +50,7 @@ export function SiteNav({ dict, locale }: { dict: Dictionary; locale: Locale }) 
           className="shell flex h-16 items-center justify-between gap-4"
         >
           <Link
-            href="#accueil"
+            href="#home"
             aria-label={`${dict.nav.brand} — ${dict.meta.role}`}
             className="group flex items-center gap-3"
           >
@@ -82,11 +84,6 @@ export function SiteNav({ dict, locale }: { dict: Dictionary; locale: Locale }) 
           </ul>
 
           <div className="flex items-center gap-2.5">
-            <span className="hidden items-center gap-2 font-mono text-[0.65rem] tracking-[0.18em] text-mute uppercase xl:flex">
-              <span aria-hidden="true" className="size-1.5 rounded-full bg-lime animate-pulse-dot" />
-              {dict.nav.available}
-            </span>
-
             <LocaleSwitcher locale={locale} ariaLabel={dict.nav.language} />
 
             <a

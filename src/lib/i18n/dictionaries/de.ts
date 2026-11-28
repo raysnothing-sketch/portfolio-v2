@@ -2,170 +2,248 @@ import type { Dictionary } from "@/lib/i18n/dictionaries/fr";
 
 export const de: Dictionary = {
   meta: {
-    title: "GaZaRa — Software Engineering & Cybersicherheit",
-    role: "Software Engineer & Cybersicherheit",
+    title: "GaZaRa — Softwareentwickler & Product Engineer",
+    role: "Softwareentwickler & Product Engineer",
     description:
-      "Portfolio von GaZaRa mit Schwerpunkt Software Engineering und Cybersicherheit. Next.js/TypeScript-Projekte, Edge-Architekturen, technische Nachweise, interaktive Demos und wirkungsorientierte Dokumentation.",
-    ogHeadline: ["Software Engineering", "& Cybersicherheit."],
-    ogStack: "Next.js · TypeScript · Security · Edge · Three.js",
+      "Portfolio von GaZaRa, Softwareentwickler und Product Engineer. Ich entwickle digitale Produkte mit Code, KI und Neugier – mit einem zukünftigen Lernfokus auf Cybersicherheit und Secure Software Engineering.",
+    ogHeadline: ["Softwareentwickler", "& Product Engineer."],
+    ogStack: "Next.js · TypeScript · Produkt · KI · Cybersicherheit (Lernziel)",
   },
 
   nav: {
     aria: "Hauptnavigation",
     brand: "GaZaRa",
+    home: "Start",
+    about: "Über mich",
     projects: "Projekte",
-    system: "Methode",
-    proof: "Nachweise",
+    stack: "Tech-Stack",
+    engineering: "Engineering",
+    learning: "Lernpfad",
     contact: "Kontakt",
-    available: "Offen für Praktikum/Ausbildung",
     language: "Sprache wechseln",
   },
 
   hero: {
-    eyebrowLeft: "Software Engineering & Cybersicherheit",
-    eyebrowRight: "Next.js · TypeScript · Edge · Security",
-    titleLines: ["Ich entwickle", "zuverlässige, sichere,", "messbare Webprodukte."],
+    eyebrow: "SOFTWARE DEVELOPER & PRODUCT ENGINEER",
+    titleLines: ["Softwareentwickler", "& Product Engineer."],
+    tagline: "Ich entwickle digitale Produkte mit Code, KI und Neugier.",
     description:
-      "Student und produktorientierter Engineer mit Fokus auf Software Engineering und Cybersicherheit. Ich baue performante Next.js-Anwendungen, dokumentiere technische Entscheidungen und belege jedes Projekt mit konkreten Nachweisen: Code, Demo, Architektur und Wirkung.",
-    primaryCta: "Projekte ansehen",
-    secondaryCta: "GitHub erkunden",
+      "Ich mache aus Ideen nützliche digitale Erlebnisse – durch Softwareentwicklung, Produktdenken und kontinuierliches Lernen.",
+    focusLabel: "Aktueller Fokus",
+    focus:
+      "Software Engineering, KI-gestützte Entwicklung und der Aufbau solider Grundlagen für einen zukünftigen Weg in die Cybersicherheit.",
+    primaryCta: "Meine Arbeit entdecken",
+    secondaryCta: "Kontakt aufnehmen",
     scroll: "Scrollen",
-    proofStrip: [
-      "Projekte mit GitHub synchronisiert",
-      "Technische Fallstudien",
-      "Security-by-Design-Denkweise",
+  },
+
+  about: {
+    kicker: "01 — Über mich",
+    title: "Mit Neugier, Sorgfalt und Produktdenken bauen.",
+    intro:
+      "Ich bin ein produktorientierter Entwickler, der gern nützliche und gut durchdachte Anwendungen baut. Mein Ansatz verbindet kontinuierliches Lernen, praktisches Ausprobieren und Aufmerksamkeit für Qualität.",
+    blocks: [
+      {
+        title: "Was ich mache",
+        body:
+          "Ich konzipiere und entwickle digitale Produkte: Webanwendungen, interaktive Tools und nutzerorientierte Erlebnisse. Mir macht es Spaß, eine Idee in ein funktionierendes Produkt zu überführen.",
+      },
+      {
+        title: "Wie ich arbeite",
+        body:
+          "Ich arbeite iterativ: Bedarf klären, eine einfache Grundlage bauen, testen und dann verbessern. Ich nutze moderne Werkzeuge, einschließlich KI-gestützter Workflows, um schneller zu lernen – prüfe und validiere das Ergebnis aber immer selbst.",
+      },
+      {
+        title: "Wohin ich gehe",
+        body:
+          "Mein langfristiges Ziel ist es, mich auf Cybersicherheit und Secure Software Engineering zu spezialisieren. Dafür baue ich heute die technischen Grundlagen und Engineering-Gewohnheiten auf.",
+      },
     ],
-    stats: {
-      repos: "Öffentliche Repos",
-      stars: "Sterne",
-      languages: "Sprachen",
-      years: "Jahre Praxis",
-    },
   },
 
   projects: {
-    kicker: "01 — Projekte & Nachweise",
-    title: "Dokumentierte Projekte mit Kontext, technischen Entscheidungen und Belegen.",
-    sync: "GitHub-Sync · 1 Std. Cache",
-    all: "Alle",
-    empty: "In dieser Kategorie gibt es derzeit keine Projekte.",
+    kicker: "02 — Projekte",
+    title: "Echte Projekte, ehrlich und mit Kontext dargestellt.",
+    intro:
+      "Jedes Projekt beschreibt das Problem, die wichtigsten Funktionen, die tatsächlich eingesetzten Technologien, meinen Beitrag und den aktuellen Status. Unfertige Arbeit wird nicht als abgeschlossen dargestellt.",
+    groups: {
+      featured: "Ausgewählte Projekte",
+      other: "Weitere Projekte",
+      exploration: "Technische Erkundungen",
+    },
+    statuses: {
+      live: "Live",
+      "in-progress": "In Arbeit",
+      exploration: "Technische Erkundung",
+      archived: "Archiviert",
+    },
+    empty: "In diesem Bereich gibt es noch keine Projekte.",
     code: "Code",
-    view: "Demo / Live",
-    caseStudy: "Details",
+    live: "Live",
+    details: "Projektdetails",
     close: "Schließen",
-    problem: "Problem",
-    approach: "Technischer Ansatz",
-    impact: "Wirkung / Ergebnis",
-    proofs: "Nachweise",
-    stack: "Stack",
-    featured: "Auswahl",
-    starsUnit: "Sterne",
+    problem: "Gelöstes Problem",
+    features: "Wichtigste Funktionen",
+    contribution: "Mein Beitrag",
+    stack: "Eingesetzte Technologien",
+    status: "Status",
     updated: "Aktualisiert",
     categories: {
       ai: "KI & Automatisierung",
-      security: "Cybersicherheit",
-      education: "Bildung & Sicherheit",
-      commerce: "Plattformen & Handel",
+      security: "Sicherheit",
+      education: "Bildung",
+      commerce: "Commerce & Plattform",
       institutional: "Institutionell",
-      content: "Content & Publishing",
+      content: "Content",
       openSource: "Open Source",
       product: "Produkt",
     },
   },
 
-  proof: {
-    kicker: "02 — Nachweise & Spezialisierung",
-    title: "Software Engineering & Cybersicherheit mit nachweisorientiertem Ansatz.",
+  stack: {
+    kicker: "03 — Tech-Stack",
+    title: "Technologien, die ich tatsächlich nutze – transparent dargestellt.",
     intro:
-      "Ich zeige nicht nur Oberflächen, sondern wie ein System entworfen, abgesichert, getestet und ausgeliefert wird. Das soll sowohl für technische Recruiter als auch für Verantwortliche in der Ausbildung klar sein.",
-    pillars: [
+      "Ich liste nur Technologien auf, die ich in Projekten einsetze oder aktiv lerne. Jeder Eintrag zeigt ein ehrliches Niveau: aktuell im Lernen, praktische Kenntnisse oder Projekterfahrung.",
+    levels: {
+      "currently-learning": "Aktuell im Lernen",
+      "working-knowledge": "Praktische Kenntnisse",
+      "project-experience": "Projekterfahrung",
+    },
+    categories: [
       {
-        title: "Software Engineering",
-        body:
-          "Klare Architektur, strikte Typisierung, wiederverwendbare Komponenten, Trennung von Verantwortlichkeiten und kontrollierte technische Schulden.",
-        evidence: ["Next.js App Router", "Striktes TypeScript", "Zod-Validierung", "Tests & CI"],
+        title: "Entwicklung",
+        items: [
+          { name: "JavaScript", level: "project-experience" },
+          { name: "TypeScript", level: "project-experience" },
+          { name: "Python", level: "currently-learning" },
+        ],
       },
       {
-        title: "Angewandte Cybersicherheit",
-        body:
-          "Reduzierte Angriffsfläche, Eingabevalidierung, sicherer Umgang mit Secrets und Least-Privilege-Prinzipien.",
-        evidence: ["OWASP-Denkweise", "Serverseitige Validierung", "Headers & CSP", "Least Privilege"],
+        title: "Frontend",
+        items: [
+          { name: "React", level: "project-experience" },
+          { name: "Next.js", level: "project-experience" },
+          { name: "Tailwind CSS", level: "project-experience" },
+        ],
       },
       {
-        title: "Lieferung & Kommunikation",
-        body:
-          "Jedes Projekt ist mit Nachweisen hinterlegt: Repository, Demo, Dokumentation, technische Entscheidungen und Verbesserungsfelder.",
-        evidence: ["GitHub-Sync", "Fallstudien", "Interaktive Demos", "Dokumentation"],
+        title: "Backend & Daten",
+        items: [
+          { name: "Turso", level: "project-experience" },
+          { name: "SQLite", level: "working-knowledge" },
+          { name: "Supabase", level: "working-knowledge" },
+          { name: "Drizzle", level: "project-experience" },
+        ],
+      },
+      {
+        title: "Tools & Workflow",
+        items: [
+          { name: "Git", level: "project-experience" },
+          { name: "GitHub", level: "project-experience" },
+          { name: "Vercel", level: "project-experience" },
+          { name: "Cloudflare", level: "working-knowledge" },
+        ],
       },
     ],
-    githubTitle: "Echtes GitHub-Signal",
-    githubBody:
-      "Öffentliche Repositories, Sprachen, Sterne und Aktualisierungsdaten werden automatisch synchronisiert und spiegeln reale Aktivität wider.",
-    demoTitle: "Interaktive Demo",
-    demoBody:
-      "Ein kleiner clientseitiger Audit veranschaulicht die Security-Denkweise: prüfen, erklären, dann eine konkrete Maßnahme vorschlagen.",
-    demoChecks: [
-      { id: "https", label: "HTTPS aktiv", detail: "Der Transport ist verschlüsselt." },
-      { id: "headers", label: "Security-Header", detail: "CSP, X-Content-Type-Options, Frame-Schutz." },
-      { id: "validation", label: "Eingabevalidierung", detail: "Zod auf dem Server vor jeder Mutation." },
-      { id: "secrets", label: "Secrets geschützt", detail: "Keine Secrets im Client exponiert." },
-    ],
-    demoButton: "Audit starten",
-    demoRunning: "Audit läuft…",
-    demoResult: "Ergebnis",
-    demoScore: "Sicherheitswert",
   },
 
-  system: {
-    kicker: "03 — Methode",
-    title: "Eine klare, nachvollziehbare Arbeitsweise.",
+  engineering: {
+    kicker: "04 — Engineering",
+    title: "Praktische Prinzipien für verlässliche Produkte.",
     intro:
-      "Ich bevorzuge Systeme, die einfach zu erklären, zu warten und abzusichern sind. Jede Entscheidung sollte technisch begründbar sein.",
+      "Ich wende realistische Engineering-Prinzipien an, passend zum Kontext jedes Projekts. Ziel ist klarer, wartbarer und verantwortungsvoller Code.",
     principles: [
       {
-        title: "Lesbare Architektur",
+        title: "Klare Architektur",
         body:
-          "App Router, standardmäßig Server Components, Server Actions für Mutationen. Die Fachlogik lebt in /lib, nie in den Komponenten.",
-        tags: ["RSC", "Server Actions", "Feature-driven"],
+          "Code so strukturieren, dass er lesbar und anpassbar bleibt: klare Verantwortlichkeiten, wiederverwendbare Komponenten und eine verständliche Struktur.",
       },
       {
-        title: "Gemessene Performance",
+        title: "Wartbarkeit",
         body:
-          "Bundle-Budgets, 3D-Rendering außerhalb des Viewports gestoppt, optimierte Bilder, Cache pro Profil. Erst messen, dann optimieren.",
-        tags: ["Core Web Vitals", "ISR", "Lazy 3D"],
+          "Aussagekräftige Namen, einfache Muster und nützliche Dokumentation bevorzugen, wenn sie die spätere Arbeit am Projekt wirklich erleichtert.",
       },
       {
-        title: "Sicherheit als Standard",
+        title: "Performance",
         body:
-          "Zod-Validierung an jeder Grenze, Secrets außerhalb des Clients, abgeleitete Daten auf dem Server. Ein Formular ist nie eine Quelle der Wahrheit.",
-        tags: ["Zod", "Least Privilege", "Secure Defaults"],
+          "Auf Ladezeiten, Asset-Größe und Rendering achten und dort optimieren, wo es die Nutzererfahrung spürbar verbessert.",
+      },
+      {
+        title: "KI-gestützte Entwicklung",
+        body:
+          "KI als Werkzeug für Exploration und Produktivität nutzen – dabei Ergebnisse prüfen, verstehen und erst nach Validierung integrieren.",
+      },
+      {
+        title: "Verantwortungsvolle Entwicklung",
+        body:
+          "Grundlegende Sicherheit, Datenschutz, Barrierefreiheit und Ehrlichkeit darüber berücksichtigen, was tatsächlich umgesetzt ist.",
       },
     ],
-    treeCaption: "Verzeichnisbaum — reale Projektstruktur",
-    tree: `portfolio-v2
-├─ src/app/[locale]/   RSC · Metadaten · i18n
-├─ src/lib/github.ts   GitHub-Sync (1 Std. Cache)
-├─ src/lib/projects.ts GitHub ↔ Turso Merge + Nachweise
-├─ src/lib/i18n/       Wörterbücher DE · EN · FR
-├─ src/components/     barrierefreie UI · Motion · Three.js
-└─ src/lib/db/         Turso libSQL · Drizzle ORM`,
+  },
+
+  learning: {
+    kicker: "05 — Lernpfad",
+    eyebrow: "BEYOND DEVELOPMENT — MY LEARNING JOURNEY",
+    title: "Eine kohärente Entwicklung, Schritt für Schritt aufgebaut.",
+    intro:
+      "Mein Weg ist bewusst progressiv: heute reale Produkte bauen, Engineering-Grundlagen stärken und langfristig in Richtung Cybersicherheit wachsen.",
+    phases: [
+      {
+        label: "Heute",
+        title: "Softwareentwickler & Product Engineer",
+        body: "Ich baue Anwendungen, Plattformen und digitale Produkte.",
+      },
+      {
+        label: "Im Aufbau",
+        title: "Grundlagen im Software Engineering",
+        body: "Python, Git, Linux, Netzwerke, Softwarearchitektur und Best Practices.",
+      },
+      {
+        label: "Zukünftiges Ziel",
+        title: "Cybersecurity Engineer",
+        body: "Cyberabwehr, Pentesting, Forensik und Systemsicherheit.",
+      },
+    ],
+    stagesTitle: "Aktuelle Lern-Roadmap",
+    stages: [
+      {
+        title: "Grundlagen der Programmierung",
+        body: "Python, Algorithmen, Datenstrukturen, Git und Software Engineering.",
+      },
+      {
+        title: "Systeme & Infrastruktur",
+        body: "Linux, Kommandozeile, Betriebssysteme, Netzwerke und Infrastruktur.",
+      },
+      {
+        title: "Grundlagen der Cybersicherheit",
+        body:
+          "Netzwerksicherheit, Systemhärtung, Authentifizierung, häufige Schwachstellen und defensive Sicherheit.",
+      },
+      {
+        title: "Künftige Spezialisierung",
+        body:
+          "Digitale Forensik, Penetrationstests, Security Engineering und Incident Response.",
+      },
+    ],
+    note: "Lern-Roadmap – in Arbeit, noch keine professionelle Expertise.",
   },
 
   contact: {
-    kicker: "04 — Kontakt",
-    title: "Lassen Sie uns über ein Projekt, Praktikum oder eine Ausbildung sprechen.",
+    kicker: "06 — Kontakt",
+    title: "Lass uns etwas Nützliches bauen.",
     body:
-      "Ich kann sowohl mit technischen Recruitern als auch mit Verantwortlichen in der Ausbildung sprechen. Ich erkläre Architekturentscheidungen, den Security-Ansatz und messbare Ergebnisse nachvollziehbar.",
+      "Ich bin offen für Gespräche über Projekte, Praktika, Lernmöglichkeiten und Zusammenarbeit. Melde dich gern.",
+    emailLabel: "E-Mail",
     copied: "Adresse kopiert",
     copyHint: "Adresse kopieren",
-    github: "Mein GitHub ansehen",
-    location: "Europa · Remote / hybrid",
+    github: "GitHub ansehen",
+    location: "Deutschland / Remote",
   },
 
   footer: {
     brand: "GaZaRa — Portfolio / 2026",
-    builtWith: "Next.js 16 · Turso · Three.js · Motion · Barrierefreiheit",
-    views: "Aufrufe",
+    builtWith: "Next.js 16 · TypeScript · Tailwind · Turso",
     top: "Nach oben",
   },
 

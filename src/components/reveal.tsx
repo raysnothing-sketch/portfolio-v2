@@ -8,11 +8,19 @@ type RevealProps = {
   className?: string;
   delay?: number;
   y?: number;
+  amount?: number;
   as?: "div" | "section" | "li" | "span";
 };
 
 /** Apparition douce au scroll, désactivée si l'utilisateur réduit les animations. */
-export function Reveal({ children, className, delay = 0, y = 22, as = "div" }: RevealProps) {
+export function Reveal({
+  children,
+  className,
+  delay = 0,
+  y = 22,
+  amount,
+  as = "div",
+}: RevealProps) {
   const reduce = useReducedMotion();
   const Component = motion[as];
 
@@ -21,7 +29,7 @@ export function Reveal({ children, className, delay = 0, y = 22, as = "div" }: R
       className={className}
       initial={reduce ? false : { opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-70px" }}
+      viewport={{ once: true, margin: "-70px", amount }}
       transition={{ duration: 0.75, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
